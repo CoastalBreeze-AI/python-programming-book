@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinykit"
+version = "1.0.0"
+description = "The back office of a simulated streaming service, in the standard library"
+requires-python = ">=3.12"
+dependencies = []
+classifiers = ["Programming Language :: Python :: 3"]
+
+[project.scripts]
+tinykit = "tinykit.cli:main"
+
+[tool.setuptools]
+packages = ["tinykit"]
