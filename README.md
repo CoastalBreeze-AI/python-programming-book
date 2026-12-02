@@ -10,6 +10,7 @@ This repository matches the **first printing, 2026**. Corrections are listed in 
 |---|---|
 | `tinykit/` | The complete library: 18 modules and an empty `__init__.py`. The book prints each module in its listings (Appendix A, Section A.3, has the table of listings), sometimes with a `# ... omitted:` line where code is left out; this folder has every line. The company simulator, `data.py`, isn't printed at all (Appendix C) |
 | `tests/` | The library's tests, one file per chapter from 2 to 16, plus `test_appc.py` for the simulator of Appendix C (Appendix A, Section A.4) |
+| `labs/` | Each chapter's lab listings that aren't module code, as one runnable script per chapter (Chapters 2 to 16), generated from the chapter |
 | `advanced/ch07_nfa.py` | The backtracking-free regular expression matcher of Chapter 7's Advanced section, as a standalone script |
 | `pyproject.toml` | The package metadata built in Section 15.9, with the `tinykit` command |
 | `CHECKSUMS.txt` | The SHA-256 hash of every file in `tinykit/` |
@@ -37,6 +38,14 @@ python -m unittest discover -s tests      # all 298 tests
 python -m unittest tests.test_ch05        # one chapter's tests
 ```
 
+**Run a lab script** from this folder. Each script puts this folder on Python's path itself, so `tinykit` imports from anywhere:
+
+```text
+python -X utf8 labs/ch02_starting_tinykit_lab.py
+```
+
+Most take a few seconds. Chapter 11's generates 200,000 viewing events, about a minute, and caches them in `out/`; Chapter 16's starts worker processes and a local web server on 127.0.0.1, about half a minute. Chapter 15's ends with a `unittest` run whose failing test is the point of Listing 15.23, so it exits with status 1 by design. Only Chapter 11's writes a file (`out/events.jsonl`, about 25 MB, ignored by Git); run it from a scratch folder if you'd rather keep this one clean.
+
 **Try the command-line tool** of Chapter 15:
 
 ```text
@@ -52,7 +61,7 @@ tickets       8,073
 invoiced      $1,628,597.85
 ```
 
-Run your own scripts from this folder, next to `tinykit`, or set `PYTHONPATH` to it (Appendix A, Section A.5). Some lab listings write files (Chapter 11 caches the event stream as JSON Lines in `out/`), so run those from a scratch folder if you'd rather keep this one clean.
+Run your own scripts from this folder, next to `tinykit`, or set `PYTHONPATH` to it (Appendix A, Section A.5). 
 
 Printed numbers should match the book exactly, except timings, memory sizes, and anything that depends on string hashing, which Python randomizes on each run (Appendix A, Section A.6).
 
