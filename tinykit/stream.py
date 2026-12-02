@@ -95,8 +95,10 @@ def sessions(events: Iterable[Event]) -> Iterator[Event]:
         customer_id = event["customer_id"]
         session = open_sessions.get(customer_id)
         if session is None:
-            # A pause or stop with no open session means the input began
-            # partway through that session, which can't be measured.
+            # A pause or stop with no open session means the
+            # input began
+            # partway through that session, which can't be
+            # measured.
             if event["action"] == "play":
                 open_sessions[customer_id] = {
                     "customer_id": customer_id,
@@ -115,8 +117,10 @@ def sessions(events: Iterable[Event]) -> Iterator[Event]:
             yield session
 
 
-# Windows are aligned to this instant, so windows whose length divides a
-# day start at midnight, and every length gives one unbroken sequence.
+# Windows are aligned to this instant, so windows whose length
+# divides a
+# day start at midnight, and every length gives one unbroken
+# sequence.
 _EPOCH = dt.datetime(2000, 1, 1)
 
 
@@ -158,7 +162,8 @@ def top_titles(sessions: Iterable[Event], k: int) -> list[tuple[str, int]]:
 
 def _to_json(value: Any) -> str:
     """Convert a date or datetime to ISO 8601 text, for json.dumps."""
-    if isinstance(value, dt.date):  # datetime is a subclass of date
+    # datetime is a subclass of date
+    if isinstance(value, dt.date):
         return value.isoformat()
     raise TypeError(f"can't write {type(value).__name__} as JSON")
 

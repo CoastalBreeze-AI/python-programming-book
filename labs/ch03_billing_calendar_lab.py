@@ -20,7 +20,8 @@ from tinykit.data import END, make_company
 
 company = make_company()
 
-# The company's invoice dates, grouped by customer, in date order.
+# The company's invoice dates, grouped by customer, in date
+# order.
 actual = {}
 for invoice in company["invoices"]:
     customer_id = invoice["customer_id"]
@@ -40,7 +41,8 @@ for sub in company["subscriptions"]:
     if expected == actual.get(customer_id, []):
         matched += 1
 
-    # The naive rule: bill while the bill's own date is before the end date.
+    # The naive rule: bill while the bill's own date is before
+    # the end date.
     anchor = signup.replace(day=min(signup.day, 28))
     naive = []
     k = 1
@@ -90,7 +92,8 @@ from tinykit.data import END, make_company
 
 company = make_company()
 
-# If the company refunded the unused days of a cancelled customer's last
+# If the company refunded the unused days of a cancelled
+# customer's last
 # month, what would it have paid back?
 churned = 0
 refunds = 0
@@ -101,7 +104,8 @@ for sub in company["subscriptions"]:
         continue
     churned += 1
     k = len(billing_dates(sub["start_date"], END, end))
-    start = add_months(sub["start_date"], k)       # last service month
+    # last service month
+    start = add_months(sub["start_date"], k)
     stop = add_months(sub["start_date"], k + 1)
     used = prorate(sub["monthly_cents"], start, stop, end)
     refund = sub["monthly_cents"] - used
@@ -123,7 +127,8 @@ import random
 
 from tinykit.billing import add_months, days_in_month
 
-rng = random.Random(2026)   # a fixed seed makes every run check the same cases
+# a fixed seed makes every run check the same cases
+rng = random.Random(2026)
 first = datetime.date(1900, 1, 1).toordinal()
 last = datetime.date(2100, 12, 31).toordinal()
 checked = 0
@@ -131,12 +136,15 @@ for _ in range(100_000):
     day = datetime.date.fromordinal(rng.randint(first, last))
     n = rng.randint(-60, 60)
     result = add_months(day, n)
-    # Postcondition 1: the result is exactly n calendar months away.
+    # Postcondition 1: the result is exactly n calendar months
+    # away.
     months_apart = (result.year - day.year) * 12 + (result.month - day.month)
     assert months_apart == n, (day, n, result)
-    # Postcondition 2: keep the day number, unless the month is too short.
+    # Postcondition 2: keep the day number, unless the month is
+    # too short.
     assert result.day == min(day.day, days_in_month(result.year, result.month))
-    # days_in_month agrees with datetime: the day after the last is the 1st.
+    # days_in_month agrees with datetime: the day after the last
+    # is the 1st.
     last_day = result.replace(day=days_in_month(result.year, result.month))
     assert (last_day + datetime.timedelta(days=1)).day == 1
     checked += 1

@@ -224,8 +224,10 @@ class TreeMap:
         if node is None:
             raise KeyError(key)
         if node.left is not None and node.right is not None:
-            # Two children: copy in the successor, the smallest key on the
-            # right, then delete the successor node, which has no left child.
+            # Two children: copy in the successor, the smallest
+            # key on the
+            # right, then delete the successor node, which has
+            # no left child.
             parent, successor = node, node.right
             while successor.left is not None:
                 parent, successor = successor, successor.left
@@ -309,7 +311,8 @@ class TreeMap:
         while stack or node is not None:
             while node is not None:
                 stack.append(node)
-                # Keys left of a node below lo are all too small: skip them.
+                # Keys left of a node below lo are all too
+                # small: skip them.
                 node = node.left if lo < node.key else None
             node = stack.pop()
             if node.key >= hi:
@@ -346,7 +349,8 @@ class MinHeap:
 
     def __init__(self, items: Iterable[Any] = ()) -> None:
         self._items = list(items)
-        # Bottom-up construction: sift down every internal node, last first.
+        # Bottom-up construction: sift down every internal node,
+        # last first.
         for i in reversed(range(len(self._items) // 2)):
             self._sift_down(i)
 
@@ -413,7 +417,8 @@ def month_tickets(company: dict, year: int, month: int) -> list[dict]:
             if t["opened"].year == year and t["opened"].month == month]
 
 
-_FINISH, _ARRIVAL = 0, 1  # At equal times, free the agent before the arrival.
+# At equal times, free the agent before the arrival.
+_FINISH, _ARRIVAL = 0, 1
 
 
 def simulate_desk(tickets: list[dict], agents: int,
@@ -431,7 +436,8 @@ def simulate_desk(tickets: list[dict], agents: int,
     if policy not in ("priority", "fcfs"):
         raise ValueError(f"unknown policy {policy!r}")
     events = MinHeap((t["opened"], _ARRIVAL, i, t) for i, t in enumerate(tickets))
-    seq = len(tickets)  # Event tie-breaker, so tickets are never compared.
+    # Event tie-breaker, so tickets are never compared.
+    seq = len(tickets)
     waiting_heap, waiting_fifo = MinHeap(), Queue()
     free, records = agents, []
 
@@ -472,7 +478,8 @@ def percentile(values: list[float], p: float) -> float:
     if not values or not 0 < p <= 100:
         raise ValueError("need values and 0 < p <= 100")
     ordered = sorted(values)
-    rank = -(-p * len(ordered) // 100)  # ceil(p * n / 100) without floats
+    # ceil(p * n / 100) without floats
+    rank = -(-p * len(ordered) // 100)
     return ordered[int(rank) - 1]
 
 

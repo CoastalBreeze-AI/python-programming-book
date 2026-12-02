@@ -12,7 +12,8 @@ from dataclasses import dataclass, field
 
 from tinykit.data import CONTRACTS, PAYMENT_METHODS, PLANS, REGIONS
 
-# Chapter 2's parse_money, repeated here on purpose so the module stands alone.
+# Chapter 2's parse_money, repeated here on purpose so the
+# module stands alone.
 _MONEY = re.compile(r"(-)?\$?(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d{1,2}))?")
 
 
@@ -25,7 +26,8 @@ class Money:
     currency: str = "USD"
 
     def __post_init__(self):
-        # bool is a subclass of int, but Money(True) is surely a mistake.
+        # bool is a subclass of int, but Money(True) is surely a
+        # mistake.
         if not isinstance(self.cents, int) or isinstance(self.cents, bool):
             raise TypeError(f"cents must be an int, not {type(self.cents).__name__}")
         if not (len(self.currency) == 3 and self.currency.isalpha()
@@ -54,7 +56,8 @@ class Money:
         return Money(self.cents + other.cents, self.currency)
 
     def __radd__(self, other):
-        # Lets sum() start from its default of 0 without a start argument.
+        # Lets sum() start from its default of 0 without a start
+        # argument.
         if other == 0:
             return self
         return NotImplemented
@@ -69,7 +72,8 @@ class Money:
         return Money(-self.cents, self.currency)
 
     def __mul__(self, factor):
-        # Only whole numbers: a float factor would bring back rounding error.
+        # Only whole numbers: a float factor would bring back
+        # rounding error.
         if not isinstance(factor, int) or isinstance(factor, bool):
             return NotImplemented
         return Money(self.cents * factor, self.currency)

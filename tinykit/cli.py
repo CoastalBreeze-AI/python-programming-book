@@ -153,7 +153,8 @@ def build_parser() -> argparse.ArgumentParser:
 
 def main(argv: list[str] | None = None) -> int:
     """Runs the command line in argv (default sys.argv[1:]); returns the exit status."""
-    args = build_parser().parse_args(argv)  # exits with status 2 on a usage error
+    # exits with status 2 on a usage error
+    args = build_parser().parse_args(argv)
     level = [logging.WARNING, logging.INFO, logging.DEBUG][min(args.verbose, 2)]
     logging.basicConfig(level=level, stream=sys.stderr, force=True,
                         format="%(levelname)s %(name)s: %(message)s")

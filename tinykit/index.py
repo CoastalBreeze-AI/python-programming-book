@@ -14,7 +14,8 @@ name, a tuple of field names (giving a tuple key), or a function of a record.
 from collections import Counter
 from collections.abc import Callable, Hashable
 
-MAX_LOAD = 0.75  # grow the table when size / capacity would exceed this
+# grow the table when size / capacity would exceed this
+MAX_LOAD = 0.75
 
 
 def new_table(capacity: int = 8, hash_fn: Callable = hash) -> dict:
@@ -46,7 +47,8 @@ def put(table: dict, key: Hashable, value) -> None:
             return
     if (table["size"] + 1) / len(table["buckets"]) > MAX_LOAD:
         _resize(table, 2 * len(table["buckets"]))
-        bucket = _bucket(table, key)  # the key's bucket has moved
+        # the key's bucket has moved
+        bucket = _bucket(table, key)
     bucket.append((key, value))
     table["size"] += 1
 
@@ -69,8 +71,10 @@ def delete(table: dict, key: Hashable) -> None:
     bucket = _bucket(table, key)
     for i, (k, _) in enumerate(bucket):
         if k == key:
-            # Order within a bucket doesn't matter, so move the last pair
-            # into the hole instead of shifting everything after it.
+            # Order within a bucket doesn't matter, so move the
+            # last pair
+            # into the hole instead of shifting everything after
+            # it.
             bucket[i] = bucket[-1]
             bucket.pop()
             table["size"] -= 1
@@ -110,7 +114,8 @@ def table_stats(table: dict) -> dict:
     }
 
 
-# Dictionary patterns over lists of records ---------------------------------
+# Dictionary patterns over lists of records
+# ---------------------------------
 
 def key_function(key) -> Callable:
     """Turn a key spec into a function of a record.
@@ -181,7 +186,8 @@ def join(left: list, right: list, on, how: str = "inner",
     if how not in ("inner", "left"):
         raise ValueError(f"how must be 'inner' or 'left', not {how!r}")
     on = (on,) if isinstance(on, str) else tuple(on)
-    # Build: a hash index from each right key to its row numbers.
+    # Build: a hash index from each right key to its row
+    # numbers.
     index = {}
     for j, record in enumerate(right):
         key = _join_key(record, on)

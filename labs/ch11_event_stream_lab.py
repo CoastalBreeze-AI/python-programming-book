@@ -46,7 +46,8 @@ from tinykit.stream import read_events, sessions, top_titles, window_counts
 path = Path("out") / "events.jsonl"
 start = time.perf_counter()
 
-# A generator is used up after one pass, so each question rereads the file.
+# A generator is used up after one pass, so each question
+# rereads the file.
 actions = Counter(event["action"] for event in read_events(path))
 print("actions:", dict(actions))
 

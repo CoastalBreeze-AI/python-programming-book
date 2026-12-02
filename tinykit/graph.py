@@ -189,7 +189,8 @@ def dfs(graph: Graph, sources: Iterable[Node] | None = None) -> DFSResult:
         result.discovered[root] = clock
         result.parent[root] = None
         result.preorder.append(root)
-        # A frame is a node and an iterator over its untried neighbors.
+        # A frame is a node and an iterator over its untried
+        # neighbors.
         stack = [(root, iter(graph.neighbors(root)))]
         while stack:
             u, untried = stack[-1]
@@ -240,7 +241,8 @@ def components(graph: Graph) -> list[set]:
 def find_cycle(graph: Graph) -> list | None:
     """Return one cycle, such as [a, b, c, a], or None if there is none."""
     parent: dict = {}
-    on_path = set()  # the nodes on the current path from the root
+    # the nodes on the current path from the root
+    on_path = set()
     for root in graph:
         if root in parent:
             continue
@@ -255,7 +257,8 @@ def find_cycle(graph: Graph) -> list | None:
                     on_path.add(v)
                     stack.append((v, iter(graph.neighbors(v))))
                     break
-                # A back edge closes a cycle; in an undirected graph, the edge
+                # A back edge closes a cycle; in an undirected
+                # graph, the edge
                 # back to u's own parent doesn't count.
                 if v in on_path and (graph.directed or v != parent[u]):
                     cycle = [u]
@@ -315,7 +318,8 @@ def dijkstra(graph: Graph, source: Node) -> tuple[dict, dict]:
     dist = {source: 0}
     parent = {source: None}
     settled = set()
-    # The counter breaks ties between equal costs, so nodes are never compared.
+    # The counter breaks ties between equal costs, so nodes are
+    # never compared.
     heap = [(0, 0, source)]
     pushes = 1
     while heap:
@@ -377,7 +381,8 @@ class UnionFind:
             return False
         if self._rank[root_a] < self._rank[root_b]:
             root_a, root_b = root_b, root_a
-        self._parent[root_b] = root_a  # the shorter tree goes under the taller
+        # the shorter tree goes under the taller
+        self._parent[root_b] = root_a
         if self._rank[root_a] == self._rank[root_b]:
             self._rank[root_a] += 1
         self.n_sets -= 1

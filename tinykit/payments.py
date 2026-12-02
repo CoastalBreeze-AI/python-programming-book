@@ -82,7 +82,8 @@ class PaymentProcessor(Configurable, abc.ABC):
     demand more of its callers, or promise less, than this.
     """
 
-    method: str = ""  # the payment-method name, such as "credit_card"
+    # the payment-method name, such as "credit_card"
+    method: str = ""
 
     @abc.abstractmethod
     def charge(self, invoice_id: str, cents: int) -> Receipt:

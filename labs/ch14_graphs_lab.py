@@ -135,7 +135,8 @@ while sorter.is_active():
     print(f"stage {stage}: {', '.join(ready)}")
     sorter.done(*ready)
 
-needs["snapshot_db"] = ["revenue_report"]  # a mistake: wait for today's report
+# a mistake: wait for today's report
+needs["snapshot_db"] = ["revenue_report"]
 for check in (lambda: topological_order(job_graph(needs)),
               lambda: graphlib.TopologicalSorter(needs).prepare()):
     try:

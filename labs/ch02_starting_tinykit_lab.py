@@ -22,7 +22,8 @@ company = make_company()
 invoices = company["invoices"]
 print(len(invoices), "invoices; the first is", invoices[0])
 
-# Chapter 3 explains for and if. Read the loop as: for each invoice in the
+# Chapter 3 explains for and if. Read the loop as: for each
+# invoice in the
 # list, if it is dated in 2025, run the three indented lines.
 count = 0
 total_cents = 0
@@ -46,7 +47,8 @@ print("error in dollars:            ", total_dollars - total_cents / 100)
 from tinykit.data import PLAN_PRICE_CENTS
 from tinykit.money import add_tax, apply_rate, format_money, split_cents
 
-# A premium bill with an extra-screens add-on, shared by a family of three.
+# A premium bill with an extra-screens add-on, shared by a
+# family of three.
 bill = PLAN_PRICE_CENTS["premium"] + 499
 print("monthly bill:     ", format_money(bill))
 

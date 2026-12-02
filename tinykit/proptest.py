@@ -31,7 +31,8 @@ def _toward(value: int, target: int) -> list[int]:
     step = value - target
     while step != 0:
         candidates.append(value - step)
-        step = step // 2 if step > 0 else -(-step // 2)  # halve toward zero
+        # halve toward zero
+        step = step // 2 if step > 0 else -(-step // 2)
     return candidates
 
 
@@ -43,7 +44,8 @@ def integers(lo: int, hi: int) -> Gen[int]:
     edges = sorted({lo, hi, target})
 
     def draw(rng: random.Random) -> int:
-        if rng.random() < 0.1:  # boundaries find many bugs, so try them often
+        # boundaries find many bugs, so try them often
+        if rng.random() < 0.1:
             return rng.choice(edges)
         return rng.randint(lo, hi)
 
@@ -71,7 +73,8 @@ def lists[T](gen: Gen[T], max_len: int = 10) -> Gen[list[T]]:
         n = len(items)
         candidates: list[list[T]] = [[]] if n else []
         size = n // 2
-        while size >= 1:  # remove a block of `size` elements, halving the size
+        # remove a block of `size` elements, halving the size
+        while size >= 1:
             for start in range(0, n - size + 1, size):
                 candidates.append(items[:start] + items[start + size:])
             size //= 2
@@ -123,7 +126,8 @@ def _error(prop: Callable[..., Any], args: tuple[Any, ...]) -> Exception | None:
     """Runs prop(*args) and returns the exception it raised, or None."""
     try:
         prop(*args)
-    except Exception as exc:  # any failure counts, not only AssertionError
+    # any failure counts, not only AssertionError
+    except Exception as exc:
         return exc
     return None
 
@@ -139,7 +143,8 @@ def shrink_failure(prop: Callable[..., Any], gens: Sequence[Gen[Any]],
         improved = False
         for i, gen in enumerate(gens):
             for candidate in gen.shrink(args[i]):
-                if candidate == args[i]:  # a careless shrinker could loop forever
+                # a careless shrinker could loop forever
+                if candidate == args[i]:
                     continue
                 trial = args[:i] + (candidate,) + args[i + 1:]
                 trial_error = _error(prop, trial)

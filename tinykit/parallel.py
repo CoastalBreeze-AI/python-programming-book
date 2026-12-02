@@ -148,7 +148,8 @@ def running_service(company: dict, delay: float = 0.05) -> Iterator[str]:
 
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self) -> None:
-            time.sleep(delay)  # Stands in for a database query or a far server.
+            # Stands in for a database query or a far server.
+            time.sleep(delay)
             customer_id = self.path.removeprefix("/customers/")
             if self.path.startswith("/customers/") and customer_id in customers:
                 c = customers[customer_id]
@@ -167,14 +168,16 @@ def running_service(company: dict, delay: float = 0.05) -> Iterator[str]:
         def log_message(self, format: str, *args: Any) -> None:
             pass  # Keep the console quiet.
 
-    server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)  # Port 0: any free port.
+    # Port 0: any free port.
+    server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
     try:
         host, port = server.server_address[:2]
         yield f"http://{host}:{port}"
     finally:
-        server.shutdown()  # Stops serve_forever and waits for it to return.
+        # Stops serve_forever and waits for it to return.
+        server.shutdown()
         server.server_close()
         thread.join()
 

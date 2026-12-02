@@ -23,7 +23,8 @@ people = join(company["customers"], company["subscriptions"], "customer_id")
 print(len(people), "rows; columns:", ", ".join(list(people[0])[:4]), "...",
       ", ".join(list(people[0])[-3:]))
 
-# Churn rate by contract and region: counts, then one division per group.
+# Churn rate by contract and region: counts, then one division
+# per group.
 def churn_rate(rows):
     return sum(p["end_date"] is not None for p in rows) / len(rows)
 
@@ -35,7 +36,8 @@ for contract in CONTRACTS:
     rates.append(churn_rate(by_contract[contract]))
     print(f"{contract:<16}" + "".join(f"{rate:8.3f}" for rate in rates))
 
-# Tickets per customer, with a left join so customers without tickets stay.
+# Tickets per customer, with a left join so customers without
+# tickets stay.
 per_customer = count_by(company["tickets"], "customer_id")
 counts = [{"customer_id": cid, "tickets": n} for cid, n in per_customer.items()]
 with_counts = join(people, counts, "customer_id", how="left")
@@ -59,7 +61,8 @@ def email_key(customer):
 
 print("groups sharing an email:", len(find_duplicates(customers, email_key)))
 
-# Plant a duplicate: customer C00009 signs up again with a messier address.
+# Plant a duplicate: customer C00009 signs up again with a
+# messier address.
 again = dict(customers[8], customer_id="C02001",
              email=" Ian.Patel+promo@Example.ORG")
 for group in find_duplicates(customers + [again], email_key):
@@ -88,7 +91,8 @@ for k, cid in enumerate(ids):
     builtin[cid] = k
 stats = table_stats(table)
 print({k: stats[k] for k in ("size", "capacity", "load", "empty", "longest")})
-# If hashes behave like random numbers, chain lengths follow a Poisson law.
+# If hashes behave like random numbers, chain lengths follow a
+# Poisson law.
 for length, buckets in stats["chains"].items():
     expected = (stats["capacity"] * math.exp(-stats["load"])
                 * stats["load"] ** length / math.factorial(length))

@@ -7,7 +7,8 @@ tickets and catalog titles.
 import re
 import unicodedata
 
-# Letters that Unicode treats as letters in their own right, not as a base
+# Letters that Unicode treats as letters in their own right, not
+# as a base
 # letter plus a mark, so NFKD can't take them apart.
 FOLD = {"ø": "o", "æ": "ae", "œ": "oe", "đ": "d", "ł": "l", "þ": "th"}
 

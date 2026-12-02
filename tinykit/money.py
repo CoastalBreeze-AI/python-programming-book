@@ -6,7 +6,8 @@ through decimal.Decimal, so no float ever touches a balance.
 """
 from decimal import ROUND_HALF_UP, Decimal
 
-ONE_CENT = Decimal(1)  # quantize to whole cents, since amounts are in cents
+# quantize to whole cents, since amounts are in cents
+ONE_CENT = Decimal(1)
 
 
 def parse_money(text):
@@ -21,8 +22,10 @@ def parse_money(text):
     body = body.removeprefix("-").removeprefix("$")
     whole, point, fraction = body.partition(".")
     digits = whole.replace(",", "")
-    # Each test runs only if the ones before it passed (short-circuit), so
-    # int(digits) is never called on text that isn't made of digits.
+    # Each test runs only if the ones before it passed
+    # (short-circuit), so
+    # int(digits) is never called on text that isn't made of
+    # digits.
     valid = (digits.isascii() and digits.isdecimal()
              and (fraction == "" or (fraction.isascii() and fraction.isdecimal()))
              and len(fraction) <= 2

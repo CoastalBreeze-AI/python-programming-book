@@ -41,7 +41,8 @@ for sort in [insertion_sort, merge_sort, quicksort]:
     for kind in ["random", "sorted", "reversed"]:
         cells = []
         for n in SIZES:
-            # Insertion sort on large unsorted inputs takes too long to wait for.
+            # Insertion sort on large unsorted inputs takes too
+            # long to wait for.
             if sort is insertion_sort and kind != "sorted" and n > 4000:
                 cells.append(f"{'-':>12}")
             else:

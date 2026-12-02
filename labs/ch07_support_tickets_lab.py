@@ -49,7 +49,8 @@ print("error codes:", codes.most_common())
 print("tickets with a lowercase code:",
       sum([bool(re.search(r"\be\d{3}\b", t["text"])) for t in tickets]))
 
-# Which tickets name a plan, and is it the plan the customer is on?
+# Which tickets name a plan, and is it the plan the customer is
+# on?
 plan_of = {s["customer_id"]: s["plan"] for s in company["subscriptions"]}
 plan_word = re.compile(r"\b(" + "|".join(PLANS) + r")\b")
 named = [(t, plan_word.search(normalize(t["text"]))) for t in tickets]

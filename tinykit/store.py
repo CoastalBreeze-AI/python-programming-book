@@ -50,9 +50,12 @@ def resolve_inside(root, name):
     return target
 
 
-# Parsers. Each takes a raw value and returns a clean one or raises
-# ValueError. Only ValueError means "bad data"; any other exception is a
-# bug in the parser, and it should stop the program rather than be reported.
+# Parsers. Each takes a raw value and returns a clean one or
+# raises
+# ValueError. Only ValueError means "bad data"; any other
+# exception is a
+# bug in the parser, and it should stop the program rather than
+# be reported.
 
 def _text(value):
     """Return value stripped of surrounding spaces, if it is a string."""
@@ -62,9 +65,12 @@ def _text(value):
 
 
 _DATE_FORMATS = (
-    (re.compile(r"\d{4}-\d{2}-\d{2}"), "%Y-%m-%d"),           # 2020-03-10
-    (re.compile(r"\d{1,2}/\d{1,2}/\d{4}"), "%m/%d/%Y"),       # 7/5/2022
-    (re.compile(r"\d{1,2} [A-Za-z]{3} \d{4}"), "%d %b %Y"),   # 15 Mar 2021
+    # 2020-03-10
+    (re.compile(r"\d{4}-\d{2}-\d{2}"), "%Y-%m-%d"),
+    # 7/5/2022
+    (re.compile(r"\d{1,2}/\d{1,2}/\d{4}"), "%m/%d/%Y"),
+    # 15 Mar 2021
+    (re.compile(r"\d{1,2} [A-Za-z]{3} \d{4}"), "%d %b %Y"),
 )
 
 
@@ -153,7 +159,8 @@ def int_between(low, high):
     def parse(value):
         if isinstance(value, str) and re.fullmatch(r"-?\d+", value.strip()):
             value = int(value)
-        # bool is a subclass of int, but True is not a sensible priority.
+        # bool is a subclass of int, but True is not a sensible
+        # priority.
         if isinstance(value, bool) or not isinstance(value, int):
             raise ValueError(f"not a whole number: {value!r}")
         if not low <= value <= high:
@@ -181,10 +188,12 @@ CUSTOMER_SCHEMA = {
     "region": (one_of(REGIONS), True),
     "plan": (one_of(PLANS), True),
     "monthly_charge": (parse_cents, True),
-    "birth_year": (int_between(1900, 2008), True),  # adults at the snapshot
+    # adults at the snapshot
+    "birth_year": (int_between(1900, 2008), True),
 }
 
-# A clean file holds cents, so its column says so. Reading cents with
+# A clean file holds cents, so its column says so. Reading cents
+# with
 # parse_cents would multiply every charge by 100.
 CLEAN_CUSTOMER_SCHEMA = {
     name: spec for name, spec in CUSTOMER_SCHEMA.items() if name != "monthly_charge"
@@ -317,12 +326,14 @@ def read_jsonl(source, schema=None, key=None):
     return records, errors
 
 
-# Writers. A file is replaced only after its new contents are complete and
+# Writers. A file is replaced only after its new contents are
+# complete and
 # on disk, so a crash leaves either the old file or the new one.
 
 def _fsync_directory(directory):
     """Make a rename in directory durable, where the system allows it."""
-    if os.name == "posix":  # Windows can't open a directory this way.
+    # Windows can't open a directory this way.
+    if os.name == "posix":
         fd = os.open(directory, os.O_RDONLY)
         try:
             os.fsync(fd)
@@ -344,8 +355,10 @@ def atomic_write(path, newline=None):
     try:
         with open(fd, "w", encoding="utf-8", newline=newline) as file:
             yield file
-            file.flush()             # Python's buffer -> the operating system
-            os.fsync(file.fileno())  # the operating system's cache -> the disk
+            # Python's buffer -> the operating system
+            file.flush()
+            # the operating system's cache -> the disk
+            os.fsync(file.fileno())
         os.replace(temp, path)
     except BaseException:
         with contextlib.suppress(FileNotFoundError):
@@ -378,7 +391,8 @@ def file_sha256(path, chunk_size=1 << 16):
     digest = hashlib.sha256()
     with open(path, "rb") as file:
         while True:
-            chunk = file.read(chunk_size)  # constant memory for any file size
+            # constant memory for any file size
+            chunk = file.read(chunk_size)
             if not chunk:
                 break
             digest.update(chunk)

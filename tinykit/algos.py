@@ -52,7 +52,8 @@ def binary_search(items: Sequence, target: Any, key: Key = None,
     key = _identity if key is None else key
     less = _less(tally)
     lo, hi = 0, len(items)
-    # Invariant: keys in items[:lo] are < target; keys in items[hi:] are not.
+    # Invariant: keys in items[:lo] are < target; keys in
+    # items[hi:] are not.
     while lo < hi:
         mid = (lo + hi) // 2
         if less(key(items[mid]), target):
@@ -66,11 +67,13 @@ def insertion_sort(items: Sequence, key: Key = None, tally: Tally = None) -> lis
     """Returns a new sorted list. Stable; O(n^2), but n - 1 compares if sorted."""
     key = _identity if key is None else key
     less = _less(tally)
-    pairs = [(key(x), x) for x in items]  # compute each key once
+    # compute each key once
+    pairs = [(key(x), x) for x in items]
     for i in range(1, len(pairs)):
         current = pairs[i]
         j = i
-        # Invariant: pairs[:i] is sorted. Strict < keeps the sort stable.
+        # Invariant: pairs[:i] is sorted. Strict < keeps the
+        # sort stable.
         while j > 0 and less(current[0], pairs[j - 1][0]):
             pairs[j] = pairs[j - 1]
             j -= 1
@@ -83,7 +86,8 @@ def _merge(left: list, right: list, less: Callable[[Any, Any], bool]) -> list:
     out = []
     i = j = 0
     while i < len(left) and j < len(right):
-        # Take from the right only when strictly smaller, so ties keep order.
+        # Take from the right only when strictly smaller, so
+        # ties keep order.
         if less(right[j][0], left[i][0]):
             out.append(right[j])
             j += 1
@@ -127,7 +131,8 @@ def quicksort(items: Sequence, key: Key = None, tally: Tally = None,
         while hi - lo > 1:
             pivot = a[rng.randrange(lo, hi)][0]
             # Dijkstra's three-way partition: a[lo:lt] < pivot,
-            # a[lt:i] == pivot, a[i:gt] not yet examined, a[gt:hi] > pivot.
+            # a[lt:i] == pivot, a[i:gt] not yet examined,
+            # a[gt:hi] > pivot.
             lt, i, gt = lo, lo, hi
             while i < gt:
                 k = a[i][0]
@@ -163,14 +168,18 @@ def edit_distance(a: Sequence, b: Sequence) -> int:
     Bottom-up dynamic programming keeping two rows of the table:
     O(len(a) * len(b)) time and O(len(b)) memory.
     """
-    previous = list(range(len(b) + 1))  # distances from a[:0] to each b[:j]
+    # distances from a[:0] to each b[:j]
+    previous = list(range(len(b) + 1))
     for i in range(1, len(a) + 1):
         current = [i]
         for j in range(1, len(b) + 1):
             cost = 0 if a[i - 1] == b[j - 1] else 1
-            current.append(min(previous[j] + 1,              # delete a[i-1]
-                               current[j - 1] + 1,           # insert b[j-1]
-                               previous[j - 1] + cost))      # substitute or keep
+            # delete a[i-1]
+            current.append(min(previous[j] + 1,
+                               # insert b[j-1]
+                               current[j - 1] + 1,
+                               # substitute or keep
+                               previous[j - 1] + cost))
         previous = current
     return previous[-1]
 

@@ -50,7 +50,8 @@ def add_months(day, n):
     clamped to the last day of that month: add_months(Jan 31, 1) is Feb 28
     or Feb 29.
     """
-    # Count months from year 0 so that one division finds year and month.
+    # Count months from year 0 so that one division finds year
+    # and month.
     index = day.year * 12 + (day.month - 1) + n
     year, month0 = divmod(index, 12)
     month = month0 + 1
@@ -72,10 +73,13 @@ def billing_dates(signup, until, end):
     anchor = signup.replace(day=min(signup.day, BILLING_DAY_CAP))
     dates = []
     k = 1
-    period = add_months(signup, k)  # the day service month k starts
+    # the day service month k starts
+    period = add_months(signup, k)
     day = add_months(anchor, k)     # the day month k is billed
-    # Invariant: dates holds the bills for months 1 to k - 1, in order.
-    # Variant: the number of months from period to until, which falls by 1.
+    # Invariant: dates holds the bills for months 1 to k - 1, in
+    # order.
+    # Variant: the number of months from period to until, which
+    # falls by 1.
     while period <= until and (end is None or period < end):
         dates.append(day)
         k += 1
@@ -103,7 +107,8 @@ def prorate(cents, start, end, stop):
         raise ValueError(f"stop ({stop}) must be from {start} to {end}")
     used = (stop - start).days
     period = (end - start).days
-    # Exact integer rounding: floor(cents * used / period + 1/2).
+    # Exact integer rounding: floor(cents * used / period +
+    # 1/2).
     return (2 * cents * used + period) // (2 * period)
 
 

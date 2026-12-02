@@ -26,7 +26,8 @@ charges = charges_for_month(company, 2025, 12)
 print(len(charges), "invoices in December 2025")
 print("registered:", {name: cls.__name__ for name, cls in REGISTRY.items()})
 
-waits = []  # the injected sleep records each wait instead of waiting
+# the injected sleep records each wait instead of waiting
+waits = []
 processors = build_processors(REGISTRY, random.Random(10), attempts=3,
                               sleep=waits.append)
 notifier = EmailNotifier()
@@ -54,7 +55,8 @@ from tinykit.payments import (REGISTRY, EmailNotifier, TransientPaymentError,
 charges = charges_for_month(make_company(), 2025, 12)
 waits = []
 processors = build_processors(REGISTRY, random.Random(10), sleep=waits.append)
-# Simulate a bad night at the card gateway: 60 percent of card attempts time out.
+# Simulate a bad night at the card gateway: 60 percent of card
+# attempts time out.
 processors["credit_card"].inner.set_params(transient_rate=0.6)
 print(processors["credit_card"].inner.get_params()["transient_rate"],
       processors["electronic"].inner.get_params()["transient_rate"])

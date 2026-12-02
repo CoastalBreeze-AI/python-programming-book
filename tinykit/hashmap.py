@@ -12,8 +12,10 @@ after every public method returns:
 from collections.abc import Callable, Hashable
 from typing import Any
 
-MAX_LOAD = 0.75  # grow the table when size / capacity would exceed this
-_MISSING = object()  # a default that no caller can pass by accident
+# grow the table when size / capacity would exceed this
+MAX_LOAD = 0.75
+# a default that no caller can pass by accident
+_MISSING = object()
 
 
 class HashMap:
@@ -47,7 +49,8 @@ class HashMap:
                 return
         if (self._size + 1) / len(self._buckets) > MAX_LOAD:
             self._resize(2 * len(self._buckets))
-            bucket = self._bucket(key)  # the key's bucket has moved
+            # the key's bucket has moved
+            bucket = self._bucket(key)
         bucket.append((key, value))
         self._size += 1
 
@@ -55,8 +58,10 @@ class HashMap:
         bucket = self._bucket(key)
         for i, (k, _) in enumerate(bucket):
             if k == key:
-                # Order within a bucket doesn't matter, so move the last pair
-                # into the hole instead of shifting everything after it.
+                # Order within a bucket doesn't matter, so move
+                # the last pair
+                # into the hole instead of shifting everything
+                # after it.
                 bucket[i] = bucket[-1]
                 bucket.pop()
                 self._size -= 1
@@ -80,8 +85,10 @@ class HashMap:
         return self._size
 
     def __iter__(self):
-        # Iterating over a fresh list of keys means that changing the map
-        # inside a loop can't confuse the loop. Chapter 11 avoids the copy.
+        # Iterating over a fresh list of keys means that
+        # changing the map
+        # inside a loop can't confuse the loop. Chapter 11
+        # avoids the copy.
         return iter(self.keys())
 
     def items(self) -> list[tuple]:
@@ -115,7 +122,8 @@ class HashMap:
         return value
 
     def __eq__(self, other):
-        # Equal to a HashMap or dict with the same pairs, in any order.
+        # Equal to a HashMap or dict with the same pairs, in any
+        # order.
         if not isinstance(other, (HashMap, dict)):
             return NotImplemented
         if len(self) != len(other):
@@ -125,7 +133,8 @@ class HashMap:
                 return False
         return True
 
-    # A container that can change must not be hashable: its hash would change.
+    # A container that can change must not be hashable: its hash
+    # would change.
     __hash__ = None
 
     def __repr__(self):

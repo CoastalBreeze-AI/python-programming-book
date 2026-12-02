@@ -22,7 +22,8 @@ company = make_company()
 months = monthly_revenue(company["invoices"])
 print(len(months), "months, from", months[0][:2], "to", months[-1][:2])
 
-# Twelve months per row; the first row is short because billing began in February.
+# Twelve months per row; the first row is short because billing
+# began in February.
 for year_rows in chunks(months[:11], 11) + chunks(months[11:], 12):
     year = year_rows[0][0]
     total = sum([c for _, _, c in year_rows])
@@ -48,7 +49,8 @@ print(len(totals), "customers were invoiced at least once")
 
 best = top_k(totals, 10, key=lambda pair: pair[1])
 for rank, (customer_id, cents) in enumerate(best, start=1):
-    # Ids run C00001, C00002, ... in list order, so the number gives the position.
+    # Ids run C00001, C00002, ... in list order, so the number
+    # gives the position.
     who = customers[int(customer_id[1:]) - 1]
     assert who["customer_id"] == customer_id
     print(f"{rank:>2}. {customer_id} {who['name']:<20} {cents:>8,} "
