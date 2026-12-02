@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="170" viewBox="0 0 640 170" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The names price and plan_price both refer to one int object whose value is 2999.">
+<title>Two names bound to the same integer object</title>
+<rect width="640" height="170" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+</defs>
+<text x="135" y="30" font-size="12" fill="#6B7280" text-anchor="middle" letter-spacing="1">NAMES</text>
+<text x="465" y="30" font-size="12" fill="#6B7280" text-anchor="middle" letter-spacing="1">OBJECTS</text>
+<rect x="60" y="48" width="150" height="38" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="135" y="72" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">price</text>
+<rect x="60" y="106" width="150" height="38" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="135" y="130" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">plan_price</text>
+<path d="M210,67 C290,67 320,84 376,88" fill="none" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M210,125 C290,125 320,108 376,104" fill="none" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="380" y="66" width="170" height="60" rx="8" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+<text x="396" y="86" font-size="12" fill="#4B4FD1">int</text>
+<text x="465" y="108" font-size="22" font-weight="600" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">2999</text>
+</svg>

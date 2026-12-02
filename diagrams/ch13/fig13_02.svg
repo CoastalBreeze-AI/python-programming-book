@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="312" viewBox="0 0 640 312" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Two constant-time changes. Pushing at the front, first = Node(T0, first), makes a new node T0 whose next refers to the old first node, T1, which leads on to T2 and beyond; first now refers to T0. Unlinking the node after second, second.next = third.next, sets the next of T2 to None, the value of third.next, so the chain ends at T2 and the node T3 is no longer reached from it.">
+<title>Two constant-time changes to a chain</title>
+<rect width="640" height="312" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+  <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6667F4"/>
+  </marker>
+</defs>
+<text x="30" y="24" font-size="13" fill="#1F2937">push at front:  <tspan font-family="Consolas, DejaVu Sans Mono, monospace">first = Node(&quot;T0&quot;, first)</tspan></text>
+<rect x="58.0" y="38" width="96" height="30" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="106" y="58" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">first</text>
+<line x1="106" y1="68" x2="106" y2="103" stroke="#6667F4" stroke-width="2.2" marker-end="url(#arrowAccent)"/>
+<rect x="40" y="106" width="132" height="40" rx="4" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+<line x1="112" y1="106" x2="112" y2="146" stroke="#6667F4" stroke-width="1.2"/>
+<text x="76.0" y="132" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">&quot;T0&quot;</text>
+<line x1="142.0" y1="126.0" x2="227" y2="126.0" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<circle cx="142.0" cy="126.0" r="4" fill="#1F2937"/>
+<rect x="230" y="106" width="132" height="40" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<line x1="302" y1="106" x2="302" y2="146" stroke="#1F2937" stroke-width="1.2"/>
+<text x="266.0" y="132" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">&quot;T1&quot;</text>
+<line x1="332.0" y1="126.0" x2="417" y2="126.0" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<circle cx="332.0" cy="126.0" r="4" fill="#1F2937"/>
+<rect x="420" y="106" width="132" height="40" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<line x1="492" y1="106" x2="492" y2="146" stroke="#1F2937" stroke-width="1.2"/>
+<text x="456.0" y="132" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">&quot;T2&quot;</text>
+<line x1="522.0" y1="126.0" x2="582" y2="126.0" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<circle cx="522.0" cy="126.0" r="4" fill="#1F2937"/>
+<text x="590" y="131" font-size="15" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">...</text>
+<line x1="30" y1="170" x2="610" y2="170" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="30" y="198" font-size="13" fill="#1F2937">unlink the node after second:  <tspan font-family="Consolas, DejaVu Sans Mono, monospace">second.next = third.next</tspan></text>
+<rect x="58.0" y="212" width="96" height="30" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="106" y="232" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">second</text>
+<rect x="438.0" y="212" width="96" height="30" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="486" y="232" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">third</text>
+<line x1="106" y1="242" x2="106" y2="259" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="486" y1="242" x2="486" y2="259" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="40" y="262" width="132" height="40" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="112" y="262" width="60" height="40" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+<line x1="112" y1="262" x2="112" y2="302" stroke="#1F2937" stroke-width="1.2"/>
+<text x="76.0" y="288" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">&quot;T2&quot;</text>
+<text x="142.0" y="288" font-size="14" fill="#4B4FD1" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">None</text>
+<rect x="420" y="262" width="132" height="40" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<line x1="492" y1="262" x2="492" y2="302" stroke="#1F2937" stroke-width="1.2"/>
+<text x="456.0" y="288" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">&quot;T3&quot;</text>
+<text x="522.0" y="288" font-size="14" fill="#6B7280" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">None</text>
+</svg>

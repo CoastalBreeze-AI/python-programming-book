@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="290" viewBox="0 0 640 290" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The NFA for (a+)+ with six states, 0 to 5. Start state 4 has an empty move to 2, 2 has an empty move to 0, and 0 moves on a to 1. From 1, empty moves go to 3 and back to 0; from 3, empty moves go to the accepting state 5 and back to 2. As a dictionary: edges = 0: a to 1; 1: None to 3, None to 0; 2: None to 0; 3: None to 5, None to 2; 4: None to 2; 5: empty.">
+<title>The NFA for (a+)+</title>
+<rect width="640" height="290" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+  <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6667F4"/>
+  </marker>
+</defs>
+<text x="60" y="28" font-size="12" fill="#6B7280" text-anchor="middle">start</text>
+<line x1="60" y1="35" x2="60" y2="75" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="580" y="134" font-size="12" fill="#6B7280" text-anchor="middle">accepting</text>
+<line x1="78" y1="96" x2="145" y2="96" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="111.5" y="87" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">e</text>
+<line x1="182" y1="96" x2="249" y2="96" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="215.5" y="87" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">e</text>
+<line x1="286" y1="96" x2="353" y2="96" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="319.5" y="87" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">a</text>
+<line x1="390" y1="96" x2="457" y2="96" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="423.5" y="87" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">e</text>
+<line x1="494" y1="96" x2="561" y2="96" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="527.5" y="87" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">e</text>
+<path d="M364,112 C348,152 292,152 276,114" fill="none" stroke="#6667F4" stroke-width="2.2" marker-end="url(#arrowAccent)"/>
+<text x="320" y="160" font-size="14" fill="#4B4FD1" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">e</text>
+<path d="M470,113 C444,210 196,210 170,114" fill="none" stroke="#6667F4" stroke-width="2.2" marker-end="url(#arrowAccent)"/>
+<text x="320" y="200" font-size="14" fill="#4B4FD1" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">e</text>
+<circle cx="60" cy="96" r="18" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="60" y="101" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">4</text>
+<circle cx="164" cy="96" r="18" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="164" y="101" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">2</text>
+<circle cx="268" cy="96" r="18" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="268" y="101" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">0</text>
+<circle cx="372" cy="96" r="18" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="372" y="101" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">1</text>
+<circle cx="476" cy="96" r="18" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="476" y="101" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">3</text>
+<circle cx="580" cy="96" r="18" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<circle cx="580" cy="96" r="14" fill="none" stroke="#1F2937" stroke-width="1.4"/>
+<text x="580" y="101" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">5</text>
+<line x1="40" y1="226" x2="600" y2="226" stroke="#D1D5DB" stroke-width="1.2"/>
+<g font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">
+  <text x="40" y="252" xml:space="preserve">edges = {0: [("a", 1)], 1: [(None, 3), (None, 0)], 2: [(None, 0)],</text>
+  <text x="40" y="272" xml:space="preserve">         3: [(None, 5), (None, 2)], 4: [(None, 2)], 5: []}</text>
+</g>
+</svg>

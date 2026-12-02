@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="252" viewBox="0 0 640 252" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The LEGB rule as four nested boxes. The outermost is built-in, with len, print, sorted, ValueError, and more. Inside it is global, the module, with rate, show_rate, make_tax, and more. Inside that is enclosing, make_tax's frame, with rate_percent. Innermost is local, add_tax's frame, with cents. A name used in the local box is looked up there first, then in each surrounding box, from the inside out.">
+<title>The LEGB rule as nested scopes</title>
+<rect width="640" height="252" fill="#FFFFFF"/>
+<!-- built-in -->
+<rect x="20" y="16" width="600" height="220" rx="8" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="36" y="38" font-size="14" fill="#1F2937"><tspan font-weight="600">built-in:</tspan> <tspan font-family="Consolas, DejaVu Sans Mono, monospace">len, print, sorted, ValueError, ...</tspan></text>
+<!-- global -->
+<rect x="42" y="50" width="556" height="172" rx="7" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.2"/>
+<text x="58" y="72" font-size="14" fill="#1F2937"><tspan font-weight="600">global</tspan> (module): <tspan font-family="Consolas, DejaVu Sans Mono, monospace">rate, show_rate, make_tax, ...</tspan></text>
+<!-- enclosing -->
+<rect x="64" y="84" width="512" height="124" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="80" y="106" font-size="14" fill="#1F2937"><tspan font-weight="600">enclosing</tspan> (<tspan font-family="Consolas, DejaVu Sans Mono, monospace">make_tax</tspan>'s frame): <tspan font-family="Consolas, DejaVu Sans Mono, monospace">rate_percent</tspan></text>
+<!-- local -->
+<rect x="86" y="118" width="468" height="76" rx="6" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+<text x="102" y="140" font-size="14" fill="#1F2937"><tspan font-weight="600" fill="#4B4FD1">local</tspan> (<tspan font-family="Consolas, DejaVu Sans Mono, monospace">add_tax</tspan>'s frame): <tspan font-family="Consolas, DejaVu Sans Mono, monospace">cents</tspan></text>
+<text x="102" y="164" font-size="13" fill="#1F2937">a name used here is looked up in this box first,</text>
+<text x="102" y="182" font-size="13" fill="#1F2937">then in each surrounding box, from the inside out</text>
+</svg>

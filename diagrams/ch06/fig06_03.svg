@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="334" viewBox="0 0 640 334" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="A compact dictionary. The sparse index array has eight slots; slots 1, 4, 6, and 7 hold the positions 1, 0, 2, and 3, and the rest are empty. Each position points into the dense entries array, which holds (hash, 2020, a), (hash, 2025, b), (hash, 2028, c), and (hash, 2036, d) in insertion order.">
+<title>A compact dictionary with four keys</title>
+<rect width="640" height="334" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6667F4"/>
+  </marker>
+</defs>
+<text x="40" y="26" font-size="12" fill="#6B7280" letter-spacing="1">INDEX ARRAY</text>
+<text x="40" y="314" font-size="12" fill="#6B7280">8 small ints, sparse</text>
+<text x="360" y="26" font-size="12" fill="#6B7280" letter-spacing="1">ENTRIES ARRAY</text>
+<text x="360" y="314" font-size="12" fill="#6B7280">dense, in insertion order</text>
+<!-- index array: 8 cells of 32 from y=40 -->
+<g font-family="Consolas, DejaVu Sans Mono, monospace" text-anchor="middle">
+  <g font-size="13" fill="#6B7280" text-anchor="end">
+    <text x="62" y="61">0</text><text x="62" y="93">1</text><text x="62" y="125">2</text><text x="62" y="157">3</text>
+    <text x="62" y="189">4</text><text x="62" y="221">5</text><text x="62" y="253">6</text><text x="62" y="285">7</text>
+  </g>
+  <rect x="72" y="40" width="56" height="256" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.2"/>
+  <rect x="72" y="72" width="56" height="32" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+  <rect x="72" y="168" width="56" height="32" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+  <rect x="72" y="232" width="56" height="64" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+  <g stroke="#1F2937" stroke-width="1">
+    <line x1="72" y1="72" x2="128" y2="72"/><line x1="72" y1="136" x2="128" y2="136"/>
+    <line x1="72" y1="168" x2="128" y2="168"/><line x1="72" y1="200" x2="128" y2="200"/>
+    <line x1="72" y1="232" x2="128" y2="232"/><line x1="72" y1="104" x2="128" y2="104"/>
+  </g>
+  <line x1="72" y1="264" x2="128" y2="264" stroke="#6667F4" stroke-width="1.5"/>
+  <g font-size="16" fill="#1F2937" font-weight="600">
+    <text x="100" y="94">1</text><text x="100" y="190">0</text><text x="100" y="254">2</text><text x="100" y="286">3</text>
+  </g>
+</g>
+<text x="20" y="160" font-size="12" fill="#6B7280" text-anchor="middle" transform="rotate(-90 20 160)">slot</text>
+<!-- entries array -->
+<g font-family="Consolas, DejaVu Sans Mono, monospace" text-anchor="middle">
+  <rect x="360" y="92" width="240" height="176" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <rect x="360" y="92" width="36" height="176" fill="#E5E7EB"/>
+  <rect x="360" y="92" width="240" height="176" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+  <g stroke="#1F2937" stroke-width="1">
+    <line x1="360" y1="136" x2="600" y2="136"/><line x1="360" y1="180" x2="600" y2="180"/>
+    <line x1="360" y1="224" x2="600" y2="224"/><line x1="396" y1="92" x2="396" y2="268"/>
+  </g>
+  <g font-size="13" fill="#6B7280">
+    <text x="378" y="119">0</text><text x="378" y="163">1</text><text x="378" y="207">2</text><text x="378" y="251">3</text>
+  </g>
+  <g font-size="14" fill="#1F2937">
+    <text x="498" y="119">(hash, 2020, "a")</text>
+    <text x="498" y="163">(hash, 2025, "b")</text>
+    <text x="498" y="207">(hash, 2028, "c")</text>
+    <text x="498" y="251">(hash, 2036, "d")</text>
+  </g>
+</g>
+<!-- positions point into the entries -->
+<g fill="none" stroke="#6667F4" stroke-width="1.8">
+  <path d="M128,184 C250,184 236,114 357,114" marker-end="url(#arrowAccent)"/>
+  <path d="M128,88 C250,88 236,158 357,158" marker-end="url(#arrowAccent)"/>
+  <path d="M128,248 C250,248 236,202 357,202" marker-end="url(#arrowAccent)"/>
+  <path d="M128,280 C250,280 236,246 357,246" marker-end="url(#arrowAccent)"/>
+</g>
+</svg>

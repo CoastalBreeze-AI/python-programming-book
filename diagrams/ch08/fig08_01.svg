@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="491" viewBox="0 0 640 491" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Part of the built-in exception hierarchy. BaseException has three subclasses: KeyboardInterrupt (the user pressed Ctrl+C), SystemExit (sys.exit() was called), and Exception (everything a program normally handles). Under Exception are LookupError, with IndexError and KeyError; OSError (errors reported by the operating system), with FileExistsError, FileNotFoundError, and PermissionError; TypeError; and ValueError, with UnicodeError, which has UnicodeDecodeError, and json.JSONDecodeError.">
+<title>Part of the built-in exception hierarchy</title>
+<rect width="640" height="491" fill="#FFFFFF"/>
+<rect x="58" y="101" width="562" height="374" rx="8" fill="#ECECFE" stroke="#6667F4" stroke-width="1.2"/>
+<path d="M52,47 V64 H68" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<path d="M52,47 V92 H68" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<path d="M52,47 V120 H68" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<path d="M80,131 V148 H96" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<path d="M108,159 V176 H124" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<path d="M108,159 V204 H124" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<path d="M80,131 V232 H96" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<path d="M108,243 V260 H124" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<path d="M108,243 V288 H124" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<path d="M108,243 V316 H124" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<path d="M80,131 V344 H96" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<path d="M80,131 V372 H96" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<path d="M108,383 V400 H124" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<path d="M136,411 V428 H152" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<path d="M108,383 V456 H124" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="40" y="25" width="112" height="22" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="48" y="40.5" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">BaseException</text>
+<rect x="68" y="53" width="142" height="22" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="76" y="68.5" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">KeyboardInterrupt</text>
+<text x="330" y="68.5" font-size="12" fill="#6B7280">the user pressed Ctrl+C</text>
+<rect x="68" y="81" width="90" height="22" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="76" y="96.5" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">SystemExit</text>
+<text x="330" y="96.5" font-size="12" fill="#6B7280">sys.exit() was called</text>
+<rect x="68" y="109" width="83" height="22" rx="4" fill="#FFFFFF" stroke="#6667F4" stroke-width="2.2"/>
+<text x="76" y="124.5" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">Exception</text>
+<text x="330" y="124.5" font-size="12" fill="#4B4FD1">everything a program normally handles</text>
+<rect x="96" y="137" width="97" height="22" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="104" y="152.5" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">LookupError</text>
+<rect x="124" y="165" width="90" height="22" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="132" y="180.5" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">IndexError</text>
+<rect x="124" y="193" width="75" height="22" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="132" y="208.5" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">KeyError</text>
+<rect x="96" y="221" width="68" height="22" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="104" y="236.5" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">OSError</text>
+<text x="330" y="236.5" font-size="12" fill="#6B7280">errors reported by the operating system</text>
+<rect x="124" y="249" width="127" height="22" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="132" y="264.5" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">FileExistsError</text>
+<rect x="124" y="277" width="142" height="22" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="132" y="292.5" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">FileNotFoundError</text>
+<rect x="124" y="305" width="127" height="22" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="132" y="320.5" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">PermissionError</text>
+<rect x="96" y="333" width="83" height="22" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="104" y="348.5" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">TypeError</text>
+<rect x="96" y="361" width="90" height="22" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="104" y="376.5" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">ValueError</text>
+<rect x="124" y="389" width="105" height="22" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="132" y="404.5" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">UnicodeError</text>
+<rect x="152" y="417" width="149" height="22" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="160" y="432.5" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">UnicodeDecodeError</text>
+<rect x="124" y="445" width="164" height="22" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="132" y="460.5" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">json.JSONDecodeError</text>
+</svg>

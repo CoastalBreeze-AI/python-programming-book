@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="An undirected weighted graph with vertices S, A, B, and T. The edges are S-A with weight 4, S-B 1, B-A 2, A-T 1, and B-T 5. The cheapest path from S to T, S-B-A-T, is highlighted, with total cost 1 + 2 + 1 = 4.">
+<title>A small weighted graph and its cheapest path</title>
+<rect width="640" height="280" fill="#FFFFFF"/>
+<!-- other edges -->
+<g stroke="#9CA3AF" stroke-width="2">
+  <line x1="180" y1="60" x2="440" y2="60"/>
+  <line x1="180" y1="220" x2="440" y2="220"/>
+</g>
+<!-- cheapest path S-B-A-T -->
+<g stroke="#6667F4" stroke-width="4.5" stroke-linecap="round">
+  <line x1="180" y1="60" x2="180" y2="220"/>
+  <line x1="180" y1="220" x2="440" y2="60"/>
+  <line x1="440" y1="60" x2="440" y2="220"/>
+</g>
+<!-- weights -->
+<g font-family="Consolas, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle">
+  <rect x="298" y="46" width="24" height="26" fill="#FFFFFF"/>
+  <text x="310" y="66" fill="#6B7280">4</text>
+  <rect x="298" y="206" width="24" height="26" fill="#FFFFFF"/>
+  <text x="310" y="226" fill="#6B7280">5</text>
+  <rect x="150" y="127" width="22" height="26" fill="#FFFFFF"/>
+  <text x="161" y="147" fill="#4B4FD1" font-weight="600">1</text>
+  <rect x="296" y="120" width="26" height="26" fill="#FFFFFF"/>
+  <text x="309" y="140" fill="#4B4FD1" font-weight="600">2</text>
+  <rect x="448" y="127" width="22" height="26" fill="#FFFFFF"/>
+  <text x="459" y="147" fill="#4B4FD1" font-weight="600">1</text>
+</g>
+<!-- vertices -->
+<g font-size="17" font-weight="600" text-anchor="middle">
+  <circle cx="180" cy="60" r="22" fill="#6667F4"/>
+  <text x="180" y="66" fill="#FFFFFF">S</text>
+  <circle cx="440" cy="60" r="22" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+  <text x="440" y="66" fill="#1F2937">A</text>
+  <circle cx="180" cy="220" r="22" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+  <text x="180" y="226" fill="#1F2937">B</text>
+  <circle cx="440" cy="220" r="22" fill="#6667F4"/>
+  <text x="440" y="226" fill="#FFFFFF">T</text>
+</g>
+<g font-size="13">
+  <line x1="500" y1="118" x2="530" y2="118" stroke="#6667F4" stroke-width="4.5" stroke-linecap="round"/>
+  <text x="538" y="122" fill="#1F2937">cheapest path</text>
+  <text x="538" y="140" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">1 + 2 + 1 = 4</text>
+  <line x1="500" y1="166" x2="530" y2="166" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="538" y="170" fill="#1F2937">other edges</text>
+</g>
+</svg>

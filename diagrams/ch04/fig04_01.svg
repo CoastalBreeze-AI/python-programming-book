@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="372" viewBox="0 0 640 372" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Three frames on the call stack. The running line_total frame and the invoice_line frame below it both bind monthly_cents and months to the same objects, 5499 and 12. invoice_line's plan refers to the string standard, and its total isn't bound yet. The module frame holds the global names, which refer to function objects.">
+<title>The call stack while line_total runs inside invoice_line</title>
+<rect width="640" height="372" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+</defs>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <text x="40" y="26" font-size="12" fill="#6B7280" letter-spacing="1">CALL STACK  (TOP IS RUNNING)</text>
+  <text x="510" y="26" font-size="12" fill="#6B7280" letter-spacing="1" text-anchor="middle">OBJECTS</text>
+</g>
+<!-- line_total frame, running -->
+<rect x="40" y="40" width="270" height="86" rx="6" fill="#FFFFFF" stroke="#6667F4" stroke-width="2.2"/>
+<rect x="40" y="40" width="270" height="26" rx="6" fill="#6667F4"/>
+<rect x="40" y="58" width="270" height="8" fill="#6667F4"/>
+<text x="54" y="58" font-size="13" font-weight="600" fill="#FFFFFF" font-family="Consolas, DejaVu Sans Mono, monospace">line_total</text>
+<text x="296" y="58" font-size="11" fill="#FFFFFF" text-anchor="end">running</text>
+<text x="56" y="90" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">monthly_cents</text>
+<text x="56" y="114" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">months</text>
+<!-- invoice_line frame -->
+<rect x="40" y="140" width="270" height="128" rx="6" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="40" y="140" width="270" height="26" rx="6" fill="#E5E7EB"/>
+<rect x="40" y="158" width="270" height="8" fill="#E5E7EB"/>
+<line x1="40" y1="166" x2="310" y2="166" stroke="#1F2937" stroke-width="1.2"/>
+<text x="54" y="158" font-size="13" font-weight="600" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">invoice_line</text>
+<text x="56" y="190" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">plan</text>
+<text x="56" y="214" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">monthly_cents</text>
+<text x="56" y="238" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">months</text>
+<text x="56" y="260" font-size="14" fill="#9CA3AF" font-family="Consolas, DejaVu Sans Mono, monospace">total</text>
+<text x="296" y="260" font-size="12" fill="#9CA3AF" text-anchor="end" font-style="italic">not bound yet</text>
+<!-- module frame -->
+<rect x="40" y="282" width="270" height="72" rx="6" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="40" y="282" width="270" height="26" rx="6" fill="#E5E7EB"/>
+<rect x="40" y="300" width="270" height="8" fill="#E5E7EB"/>
+<line x1="40" y1="308" x2="310" y2="308" stroke="#1F2937" stroke-width="1.2"/>
+<text x="54" y="300" font-size="13" font-weight="600" fill="#1F2937">module (global names)</text>
+<text x="56" y="332" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">dollars, line_total,</text>
+<text x="56" y="350" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">invoice_line</text>
+<!-- objects -->
+<rect x="440" y="62" width="140" height="40" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="510" y="88" font-size="16" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">5499</text>
+<rect x="440" y="118" width="140" height="40" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="510" y="144" font-size="16" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">12</text>
+<rect x="440" y="176" width="140" height="40" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="510" y="202" font-size="16" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">"standard"</text>
+<rect x="440" y="306" width="140" height="40" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="510" y="331" font-size="13" fill="#1F2937" text-anchor="middle">function objects</text>
+<!-- references from line_total -->
+<path d="M190,85 C300,85 380,76 437,76" fill="none" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M130,109 C300,109 380,132 437,132" fill="none" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<!-- references from invoice_line: the same two objects -->
+<path d="M110,185 C330,185 400,196 437,196" fill="none" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M190,209 C360,209 380,92 437,90" fill="none" stroke="#6667F4" stroke-width="1.8" marker-end="url(#arrow)"/>
+<path d="M130,233 C380,233 390,146 437,146" fill="none" stroke="#6667F4" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="402" y="246" font-size="12" fill="#4B4FD1" text-anchor="middle">the same objects</text>
+<!-- module names to functions -->
+<path d="M230,341 C330,341 380,326 437,326" fill="none" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+</svg>

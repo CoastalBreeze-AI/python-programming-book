@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="130" viewBox="0 0 640 130" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="A pull-based pipeline of four stages: the consumer (a for loop), labels, stops, and source (an islice of the stream). Each stage pulls from the next one toward the source, and values come back one at a time: one event from source to stops, one stop from stops to labels, and one label from labels to the consumer.">
+<title>A pull-based pipeline</title>
+<rect width="640" height="130" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+  <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6667F4"/>
+  </marker>
+</defs>
+<rect x="16" y="40" width="100" height="40" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="66" y="65" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">consumer</text>
+<text x="66" y="98" font-size="12" fill="#6B7280" text-anchor="middle">(<tspan font-family="Consolas, DejaVu Sans Mono, monospace">for</tspan> loop)</text>
+<rect x="186" y="40" width="100" height="40" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="236" y="65" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">labels</text>
+<rect x="356" y="40" width="100" height="40" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="406" y="65" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">stops</text>
+<rect x="524" y="40" width="100" height="40" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="574" y="65" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">source</text>
+<text x="574" y="98" font-size="12" fill="#6B7280" text-anchor="middle">(<tspan font-family="Consolas, DejaVu Sans Mono, monospace">islice</tspan> of</text>
+<text x="574" y="114" font-size="12" fill="#6B7280" text-anchor="middle">the stream)</text>
+<line x1="116" y1="52" x2="182" y2="52" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="151" y="44" font-size="12" fill="#1F2937" text-anchor="middle">pull</text>
+<line x1="186" y1="68" x2="120" y2="68" stroke="#6667F4" stroke-width="2.2" marker-end="url(#arrowAccent)"/>
+<text x="151" y="88" font-size="12" fill="#4B4FD1" text-anchor="middle" font-weight="600">one label</text>
+<line x1="286" y1="52" x2="352" y2="52" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="321" y="44" font-size="12" fill="#1F2937" text-anchor="middle">pull</text>
+<line x1="356" y1="68" x2="290" y2="68" stroke="#6667F4" stroke-width="2.2" marker-end="url(#arrowAccent)"/>
+<text x="321" y="88" font-size="12" fill="#4B4FD1" text-anchor="middle" font-weight="600">one stop</text>
+<line x1="456" y1="52" x2="520" y2="52" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="490" y="44" font-size="12" fill="#1F2937" text-anchor="middle">pull</text>
+<line x1="524" y1="68" x2="460" y2="68" stroke="#6667F4" stroke-width="2.2" marker-end="url(#arrowAccent)"/>
+<text x="490" y="88" font-size="12" fill="#4B4FD1" text-anchor="middle" font-weight="600">one event</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The nightly billing job as a directed graph of ten tasks. snapshot_db comes before load_customers and load_subscriptions, which both come before generate_invoices. generate_invoices and load_tax_rates come before apply_tax, which comes before charge_cards and email_invoices. charge_cards comes before reconcile_payments, and reconcile_payments and email_invoices both come before revenue_report.">
+<title>The nightly billing job</title>
+<rect width="640" height="440" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+</defs>
+<g stroke="#1F2937" stroke-width="1.5" fill="none">
+  <line x1="143.8" y1="51" x2="121.2" y2="80" marker-end="url(#arrow)"/>
+  <line x1="203.2" y1="51" x2="231.8" y2="80" marker-end="url(#arrow)"/>
+  <line x1="124.8" y1="113" x2="150.2" y2="142" marker-end="url(#arrow)"/>
+  <line x1="235.2" y1="113" x2="209.8" y2="142" marker-end="url(#arrow)"/>
+  <line x1="229" y1="175" x2="290.6" y2="204" marker-end="url(#arrow)"/>
+  <line x1="422.6" y1="51" x2="349.4" y2="204" marker-end="url(#arrow)"/>
+  <line x1="290.6" y1="237" x2="240.2" y2="266" marker-end="url(#arrow)"/>
+  <line x1="349.4" y1="237" x2="404.5" y2="266" marker-end="url(#arrow)"/>
+  <line x1="200" y1="299" x2="200" y2="328" marker-end="url(#arrow)"/>
+  <line x1="242" y1="361" x2="278" y2="390" marker-end="url(#arrow)"/>
+  <line x1="404.5" y1="299" x2="365.5" y2="390" marker-end="url(#arrow)"/>
+</g>
+<g font-family="Consolas, DejaVu Sans Mono, monospace" font-size="13" text-anchor="middle">
+  <rect x="119.4" y="21" width="101.2" height="30" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="170" y="41" fill="#1F2937">snapshot_db</text>
+  <rect x="408.6" y="21" width="122.8" height="30" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="470" y="41" fill="#1F2937">load_tax_rates</text>
+  <rect x="33.6" y="83" width="122.8" height="30" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="95" y="103" fill="#1F2937">load_customers</text>
+  <rect x="189.2" y="83" width="151.6" height="30" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="265" y="103" fill="#1F2937">load_subscriptions</text>
+  <rect x="107.8" y="145" width="144.4" height="30" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="180" y="165" fill="#1F2937">generate_invoices</text>
+  <rect x="276.6" y="207" width="86.8" height="30" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="320" y="227" fill="#1F2937">apply_tax</text>
+  <rect x="145.8" y="269" width="108.4" height="30" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="200" y="289" fill="#1F2937">charge_cards</text>
+  <rect x="388.6" y="269" width="122.8" height="30" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="450" y="289" fill="#1F2937">email_invoices</text>
+  <rect x="124.2" y="331" width="151.6" height="30" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="200" y="351" fill="#1F2937">reconcile_payments</text>
+  <rect x="258.6" y="393" width="122.8" height="30" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="320" y="413" fill="#1F2937">revenue_report</text>
+</g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="304" viewBox="0 0 640 304" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The call stack when factorial(3) reaches its base case. From the top: the running frame factorial with n = 0, which returns 1 at once; frames for n = 1, 2, and 3, each waiting for the call above it and then multiplying by its own n; and the module frame at the bottom, waiting for factorial(3).">
+<title>The call stack at the base case of factorial(3)</title>
+<rect width="640" height="304" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6667F4"/>
+  </marker>
+</defs>
+<text x="100" y="28" font-size="12" fill="#6B7280" letter-spacing="1">CALL STACK</text>
+<rect x="100" y="44" width="220" height="40" rx="6" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+<text x="116" y="69" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">factorial</text>
+<text x="304" y="69" font-size="14" fill="#1F2937" text-anchor="end" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">n = 0</text>
+<text x="336" y="69" font-size="13" fill="#4B4FD1" font-weight="600">returns 1 at once (base case)</text>
+<rect x="100" y="92" width="220" height="40" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="116" y="117" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">factorial</text>
+<text x="304" y="117" font-size="14" fill="#1F2937" text-anchor="end" font-family="Consolas, DejaVu Sans Mono, monospace">n = 1</text>
+<text x="336" y="117" font-size="13" fill="#6B7280">waiting for <tspan font-family="Consolas, DejaVu Sans Mono, monospace">factorial(0)</tspan>, then <tspan font-family="Consolas, DejaVu Sans Mono, monospace">1 * result</tspan></text>
+<rect x="100" y="140" width="220" height="40" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="116" y="165" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">factorial</text>
+<text x="304" y="165" font-size="14" fill="#1F2937" text-anchor="end" font-family="Consolas, DejaVu Sans Mono, monospace">n = 2</text>
+<text x="336" y="165" font-size="13" fill="#6B7280">waiting for <tspan font-family="Consolas, DejaVu Sans Mono, monospace">factorial(1)</tspan>, then <tspan font-family="Consolas, DejaVu Sans Mono, monospace">2 * result</tspan></text>
+<rect x="100" y="188" width="220" height="40" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="116" y="213" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">factorial</text>
+<text x="304" y="213" font-size="14" fill="#1F2937" text-anchor="end" font-family="Consolas, DejaVu Sans Mono, monospace">n = 3</text>
+<text x="336" y="213" font-size="13" fill="#6B7280">waiting for <tspan font-family="Consolas, DejaVu Sans Mono, monospace">factorial(2)</tspan>, then <tspan font-family="Consolas, DejaVu Sans Mono, monospace">3 * result</tspan></text>
+<rect x="100" y="236" width="220" height="40" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="116" y="261" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">&lt;module&gt;</text>
+<text x="336" y="261" font-size="13" fill="#6B7280">waiting for <tspan font-family="Consolas, DejaVu Sans Mono, monospace">factorial(3)</tspan></text>
+<text x="56" y="69" font-size="13" fill="#4B4FD1" text-anchor="end" font-weight="600">top</text>
+<line x1="62" y1="64" x2="96" y2="64" stroke="#6667F4" stroke-width="1.8" marker-end="url(#arrowAccent)"/>
+</svg>

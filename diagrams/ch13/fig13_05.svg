@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="282" viewBox="0 0 640 282" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The expression tree of (3 + 4) * (10 - 2) / 4. The root is the division, whose left operand is the multiplication and right operand is 4. The multiplication's operands are 3 + 4 and 10 - 2.">
+<title>An expression tree</title>
+<rect width="640" height="282" fill="#FFFFFF"/>
+<line x1="375" y1="50" x2="275" y2="115" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="375" y1="50" x2="475" y2="115" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="275" y1="115" x2="205" y2="180" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="275" y1="115" x2="345" y2="180" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="205" y1="180" x2="165" y2="245" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="205" y1="180" x2="245" y2="245" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="345" y1="180" x2="305" y2="245" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="345" y1="180" x2="385" y2="245" stroke="#1F2937" stroke-width="1.4"/>
+<circle cx="375" cy="50" r="19" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+<text x="375" y="55" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">/</text>
+<circle cx="275" cy="115" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="275" y="120" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">*</text>
+<circle cx="475" cy="115" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="475" y="120" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">4</text>
+<circle cx="205" cy="180" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="205" y="185" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">+</text>
+<circle cx="345" cy="180" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="345" y="185" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">-</text>
+<circle cx="165" cy="245" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="165" y="250" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">3</text>
+<circle cx="245" cy="245" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="245" y="250" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">4</text>
+<circle cx="305" cy="245" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="305" y="250" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">10</text>
+<circle cx="385" cy="245" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="385" y="250" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">2</text>
+</svg>

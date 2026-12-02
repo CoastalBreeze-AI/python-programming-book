@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="350" viewBox="0 0 640 350" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="A diamond hierarchy: Audited and Cached both inherit from Base, and Service inherits from both Audited and Cached. Service's method resolution order is Service, Audited, Cached, Base, object, and each super().setup() call moves one step along it.">
+<title>A diamond hierarchy and its MRO</title>
+<rect width="640" height="350" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6667F4"/>
+  </marker>
+</defs>
+<line x1="200" y1="97" x2="320" y2="61" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="440" y1="97" x2="320" y2="61" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="320" y1="167" x2="200" y2="131" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="320" y1="167" x2="440" y2="131" stroke="#1F2937" stroke-width="1.4"/>
+<rect x="268.0" y="27" width="104" height="34" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="320" y="49" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">Base</text>
+<rect x="148.0" y="97" width="104" height="34" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="200" y="119" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">Audited</text>
+<rect x="388.0" y="97" width="104" height="34" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="440" y="119" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">Cached</text>
+<rect x="268.0" y="167" width="104" height="34" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="320" y="189" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">Service</text>
+<line x1="40" y1="226" x2="600" y2="226" stroke="#D1D5DB" stroke-width="1.2"/>
+<text x="30" y="254" font-size="14" fill="#6B7280" font-family="Consolas, DejaVu Sans Mono, monospace">Service.__mro__:</text>
+<rect x="30.0" y="269" width="92" height="34" rx="6" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+<text x="76" y="291" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">Service</text>
+<line x1="122" y1="286" x2="149" y2="286" stroke="#6667F4" stroke-width="2.2" marker-end="url(#arrowAccent)"/>
+<rect x="152.0" y="269" width="92" height="34" rx="6" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+<text x="198" y="291" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">Audited</text>
+<line x1="244" y1="286" x2="271" y2="286" stroke="#6667F4" stroke-width="2.2" marker-end="url(#arrowAccent)"/>
+<rect x="274.0" y="269" width="92" height="34" rx="6" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+<text x="320" y="291" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">Cached</text>
+<line x1="366" y1="286" x2="393" y2="286" stroke="#6667F4" stroke-width="2.2" marker-end="url(#arrowAccent)"/>
+<rect x="396.0" y="269" width="92" height="34" rx="6" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+<text x="442" y="291" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">Base</text>
+<line x1="488" y1="286" x2="515" y2="286" stroke="#6667F4" stroke-width="2.2" marker-end="url(#arrowAccent)"/>
+<rect x="518.0" y="269" width="92" height="34" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="564" y="291" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">object</text>
+<text x="320" y="330" font-size="13" fill="#4B4FD1" text-anchor="middle">each <tspan font-family="Consolas, DejaVu Sans Mono, monospace">super().setup()</tspan> moves one step right</text>
+</svg>

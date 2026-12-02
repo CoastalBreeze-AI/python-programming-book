@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Path compression in a union-find tree. Before find of d, d's parent is b, b's parent is the root a, and e and c are children of b and a. find of d follows d to b to a, then points d directly at the root a. After, a's children are b, c, and d, and e still points at b, since it was not on the path.">
+<title>Path compression</title>
+<rect width="640" height="260" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+  <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.4" markerHeight="4.4" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6667F4"/>
+  </marker>
+</defs>
+<g font-size="12" fill="#6B7280" letter-spacing="1" text-anchor="middle">
+  <text x="160" y="24">BEFORE</text>
+  <text x="480" y="24">AFTER</text>
+</g>
+<g font-size="13" fill="#6B7280" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">
+  <text x="160" y="42">find("d")</text>
+  <text x="480" y="42">find("d")</text>
+</g>
+<line x1="320" y1="60" x2="320" y2="240" stroke="#D1D5DB" stroke-width="1.2"/>
+<line x1="199" y1="132.5" x2="172.8" y2="95.9" stroke="#1F2937" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="140.6" y1="201.5" x2="120.9" y2="167.1" stroke="#1F2937" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="79.4" y1="201.5" x2="99.1" y2="167.1" stroke="#6667F4" stroke-width="2.6" marker-end="url(#arrowAccent)"/>
+<line x1="121" y1="132.5" x2="147.2" y2="95.9" stroke="#6667F4" stroke-width="2.6" marker-end="url(#arrowAccent)"/>
+<line x1="423.4" y1="134.6" x2="464.4" y2="93.6" stroke="#1F2937" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="480" y1="129" x2="480" y2="100" stroke="#1F2937" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="410" y1="199" x2="410" y2="170" stroke="#1F2937" stroke-width="1.4" marker-end="url(#arrow)"/>
+<line x1="536.6" y1="134.6" x2="495.6" y2="93.6" stroke="#6667F4" stroke-width="2.6" marker-end="url(#arrowAccent)"/>
+<g font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" text-anchor="middle">
+  <circle cx="160" cy="78" r="19" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+  <text x="160" y="83" fill="#1F2937" font-weight="600">a</text>
+  <circle cx="110" cy="148" r="19" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+  <text x="110" y="153" fill="#1F2937" font-weight="600">b</text>
+  <circle cx="210" cy="148" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+  <text x="210" y="153" fill="#1F2937">c</text>
+  <circle cx="70" cy="218" r="19" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+  <text x="70" y="223" fill="#1F2937" font-weight="600">d</text>
+  <circle cx="150" cy="218" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+  <text x="150" y="223" fill="#1F2937">e</text>
+  <circle cx="480" cy="78" r="19" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+  <text x="480" y="83" fill="#1F2937" font-weight="600">a</text>
+  <circle cx="410" cy="148" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+  <text x="410" y="153" fill="#1F2937">b</text>
+  <circle cx="480" cy="148" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+  <text x="480" y="153" fill="#1F2937">c</text>
+  <circle cx="550" cy="148" r="19" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+  <text x="550" y="153" fill="#1F2937" font-weight="600">d</text>
+  <circle cx="410" cy="218" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+  <text x="410" y="223" fill="#1F2937">e</text>
+</g>
+<text x="566" y="112" font-size="12" fill="#4B4FD1">points at</text>
+<text x="566" y="126" font-size="12" fill="#4B4FD1">the root</text>
+</svg>

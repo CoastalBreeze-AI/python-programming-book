@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="186" viewBox="0 0 640 186" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="After rebinding, the name price refers to a new int object, 3499, and the name plan_price still refers to the int object 2999.">
+<title>Two names bound to different integer objects</title>
+<rect width="640" height="186" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+  <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6667F4"/>
+  </marker>
+</defs>
+<text x="135" y="30" font-size="12" fill="#6B7280" text-anchor="middle" letter-spacing="1">NAMES</text>
+<text x="465" y="30" font-size="12" fill="#6B7280" text-anchor="middle" letter-spacing="1">OBJECTS</text>
+<rect x="60" y="56" width="150" height="38" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="135" y="80" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">price</text>
+<rect x="60" y="126" width="150" height="38" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="135" y="150" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">plan_price</text>
+<line x1="210" y1="75" x2="376" y2="75" stroke="#6667F4" stroke-width="2.4" marker-end="url(#arrowAccent)"/>
+<line x1="210" y1="145" x2="376" y2="145" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="380" y="46" width="170" height="58" rx="8" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+<text x="396" y="65" font-size="12" fill="#4B4FD1">int</text>
+<text x="465" y="87" font-size="22" font-weight="600" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">3499</text>
+<rect x="380" y="116" width="170" height="58" rx="8" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="396" y="135" font-size="12" fill="#6B7280">int</text>
+<text x="465" y="157" font-size="22" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">2999</text>
+</svg>

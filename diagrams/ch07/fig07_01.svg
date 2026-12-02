@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="176" viewBox="0 0 640 176" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The characters of the ticket from index 11 to the end, E404 when playing, with positive indices 11 to 27 above and negative indices -17 to -1 below. The slice ticket[11:15] takes indices 11 to 14, E404, and stops before 15. The slice ticket[-7:] takes the last seven characters, playing.">
+<title>Positive and negative string indices</title>
+<rect width="640" height="176" fill="#FFFFFF"/>
+<text x="96" y="50" font-size="12" fill="#6B7280" text-anchor="end">index</text>
+<text x="96" y="116" font-size="12" fill="#6B7280" text-anchor="end">from end</text>
+<text x="100" y="84" font-size="16" fill="#9CA3AF" text-anchor="end">…</text>
+<rect x="110" y="60" width="510" height="36" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="110" y="60" width="120" height="36" fill="#ECECFE"/>
+<g stroke="#1F2937" stroke-width="1">
+  <line x1="230" y1="60" x2="230" y2="96"/>
+  <line x1="260" y1="60" x2="260" y2="96"/>
+  <line x1="290" y1="60" x2="290" y2="96"/>
+  <line x1="320" y1="60" x2="320" y2="96"/>
+  <line x1="350" y1="60" x2="350" y2="96"/>
+  <line x1="380" y1="60" x2="380" y2="96"/>
+  <line x1="410" y1="60" x2="410" y2="96"/>
+  <line x1="440" y1="60" x2="440" y2="96"/>
+  <line x1="470" y1="60" x2="470" y2="96"/>
+  <line x1="500" y1="60" x2="500" y2="96"/>
+  <line x1="530" y1="60" x2="530" y2="96"/>
+  <line x1="560" y1="60" x2="560" y2="96"/>
+  <line x1="590" y1="60" x2="590" y2="96"/>
+</g>
+<g stroke="#6667F4" stroke-width="1.5">
+  <line x1="140" y1="60" x2="140" y2="96"/><line x1="170" y1="60" x2="170" y2="96"/><line x1="200" y1="60" x2="200" y2="96"/>
+</g>
+<rect x="110" y="60" width="120" height="36" fill="none" stroke="#6667F4" stroke-width="2.2"/>
+<g font-family="Consolas, DejaVu Sans Mono, monospace" text-anchor="middle">
+  <g font-size="12" fill="#6B7280">
+    <text x="125" y="50" fill="#4B4FD1" font-weight="600">11</text>
+    <text x="155" y="50" fill="#4B4FD1" font-weight="600">12</text>
+    <text x="185" y="50" fill="#4B4FD1" font-weight="600">13</text>
+    <text x="215" y="50" fill="#4B4FD1" font-weight="600">14</text>
+    <text x="245" y="50">15</text>
+    <text x="275" y="50">16</text>
+    <text x="305" y="50">17</text>
+    <text x="335" y="50">18</text>
+    <text x="365" y="50">19</text>
+    <text x="395" y="50">20</text>
+    <text x="425" y="50">21</text>
+    <text x="455" y="50">22</text>
+    <text x="485" y="50">23</text>
+    <text x="515" y="50">24</text>
+    <text x="545" y="50">25</text>
+    <text x="575" y="50">26</text>
+    <text x="605" y="50">27</text>
+    <text x="125" y="116">-17</text>
+    <text x="155" y="116">-16</text>
+    <text x="185" y="116">-15</text>
+    <text x="215" y="116">-14</text>
+    <text x="245" y="116">-13</text>
+    <text x="275" y="116">-12</text>
+    <text x="305" y="116">-11</text>
+    <text x="335" y="116">-10</text>
+    <text x="365" y="116">-9</text>
+    <text x="395" y="116">-8</text>
+    <text x="425" y="116">-7</text>
+    <text x="455" y="116">-6</text>
+    <text x="485" y="116">-5</text>
+    <text x="515" y="116">-4</text>
+    <text x="545" y="116">-3</text>
+    <text x="575" y="116">-2</text>
+    <text x="605" y="116">-1</text>
+  </g>
+  <g font-size="16" fill="#1F2937">
+    <text x="125" y="84" font-weight="600">E</text>
+    <text x="155" y="84" font-weight="600">4</text>
+    <text x="185" y="84" font-weight="600">0</text>
+    <text x="215" y="84" font-weight="600">4</text>
+    <text x="275" y="84">w</text>
+    <text x="305" y="84">h</text>
+    <text x="335" y="84">e</text>
+    <text x="365" y="84">n</text>
+    <text x="425" y="84">p</text>
+    <text x="455" y="84">l</text>
+    <text x="485" y="84">a</text>
+    <text x="515" y="84">y</text>
+    <text x="545" y="84">i</text>
+    <text x="575" y="84">n</text>
+    <text x="605" y="84">g</text>
+  </g>
+</g>
+<!-- slices -->
+<path d="M111,128 L111,136 L229,136 L229,128" fill="none" stroke="#6667F4" stroke-width="2.2"/>
+<text x="170" y="158" font-size="13" fill="#4B4FD1" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">ticket[11:15] == "E404"</text>
+<path d="M411,128 L411,136 L619,136 L619,128" fill="none" stroke="#1F2937" stroke-width="1.5"/>
+<text x="515" y="158" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">ticket[-7:] == "playing"</text>
+</svg>

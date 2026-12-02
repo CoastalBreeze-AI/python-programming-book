@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="270" viewBox="0 0 640 270" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The states of a generator. next() takes it from GEN_CREATED to GEN_RUNNING. yield takes it from GEN_RUNNING to GEN_SUSPENDED, and next() resumes it to GEN_RUNNING. When the body returns or raises, it goes from GEN_RUNNING to GEN_CLOSED. close() takes it to GEN_CLOSED from GEN_CREATED or GEN_SUSPENDED.">
+<title>The states of a generator</title>
+<rect width="640" height="270" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+  <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6667F4"/>
+  </marker>
+</defs>
+<path d="M175,70 L241,70" fill="none" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="208" y="62" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">next()</text>
+<path d="M395,62 L461,62" fill="none" stroke="#6667F4" stroke-width="2.2" marker-end="url(#arrowAccent)"/>
+<text x="428" y="54" font-size="13" fill="#4B4FD1" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">yield</text>
+<path d="M465,80 L399,80" fill="none" stroke="#6667F4" stroke-width="2.2" marker-end="url(#arrowAccent)"/>
+<text x="432" y="98" font-size="13" fill="#4B4FD1" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">next()</text>
+<path d="M320,89 L320,207" fill="none" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="330" y="146" font-size="13" fill="#1F2937" text-anchor="start">the body returns</text>
+<text x="330" y="163" font-size="13" fill="#1F2937" text-anchor="start">or raises</text>
+<path d="M100,89 C100,190 160,230 241,230" fill="none" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="104" y="180" font-size="13" fill="#1F2937" text-anchor="end" font-family="Consolas, DejaVu Sans Mono, monospace">close()</text>
+<path d="M540,89 C540,190 480,230 399,230" fill="none" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="536" y="180" font-size="13" fill="#1F2937" text-anchor="start" font-family="Consolas, DejaVu Sans Mono, monospace">close()</text>
+<rect x="25" y="51" width="150" height="38" rx="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="100" y="75" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">GEN_CREATED</text>
+<rect x="245" y="51" width="150" height="38" rx="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="320" y="75" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">GEN_RUNNING</text>
+<rect x="465" y="51" width="150" height="38" rx="19" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+<text x="540" y="75" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">GEN_SUSPENDED</text>
+<rect x="245" y="211" width="150" height="38" rx="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="320" y="235" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">GEN_CLOSED</text>
+</svg>

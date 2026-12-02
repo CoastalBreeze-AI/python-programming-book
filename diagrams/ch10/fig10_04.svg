@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The parts of the payments lab. charges_for_month(company, 2025, 12) gives 1,013 dicts with a payment_method to run_billing(charges, processors, notifier). run_billing calls processors[method], a RetryingProcessor that retries transient errors with sleep(delay) around a SimulatedProcessor that draws from rng and raises or returns a Receipt, and calls notifier.send() on an EmailNotifier, which matches the Notifier protocol. build_processors(rng, sleep) makes the processors from the REGISTRY, filled by the register decorator, which maps credit_card to CardProcessor, electronic to ElectronicProcessor, bank_transfer to BankTransferProcessor, and mailed_check to CheckProcessor.">
+<title>The parts of the payments lab</title>
+<rect width="640" height="420" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+  <marker id="arrowGray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/>
+  </marker>
+</defs>
+<rect x="20" y="20" width="300" height="34" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="34" y="42" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">charges_for_month(company, 2025, 12)</text>
+<line x1="110" y1="54" x2="110" y2="96" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="122" y="80" font-size="12" fill="#6B7280">1,013 dicts with <tspan font-family="Consolas, DejaVu Sans Mono, monospace">payment_method</tspan></text>
+<rect x="20" y="100" width="326" height="34" rx="6" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+<text x="32" y="122" font-size="13" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">run_billing(charges, processors, notifier)</text>
+<rect x="462" y="88" width="158" height="62" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="476" y="110" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">EmailNotifier</text>
+<text x="476" y="128" font-size="12" fill="#6B7280">matches the</text><text x="476" y="143" font-size="12" fill="#6B7280"><tspan font-family="Consolas, DejaVu Sans Mono, monospace">Notifier</tspan> protocol</text>
+<line x1="346" y1="117" x2="458" y2="117" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="402" y="109" font-size="12" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace" text-anchor="middle">notifier.send()</text>
+<line x1="110" y1="134" x2="110" y2="178" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="122" y="162" font-size="12" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">processors[method]</text>
+<rect x="20" y="182" width="200" height="66" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="34" y="204" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">RetryingProcessor</text>
+<text x="34" y="223" font-size="12" fill="#6B7280">retries transient errors,</text>
+<text x="34" y="240" font-size="12" fill="#6B7280" font-family="Consolas, DejaVu Sans Mono, monospace">sleep(delay)</text>
+<line x1="220" y1="215" x2="256" y2="215" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="260" y="182" width="210" height="66" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="274" y="204" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">SimulatedProcessor</text>
+<text x="274" y="223" font-size="12" fill="#6B7280">draws from <tspan font-family="Consolas, DejaVu Sans Mono, monospace">rng</tspan></text>
+<text x="274" y="240" font-size="12" fill="#6B7280">raises or returns <tspan font-family="Consolas, DejaVu Sans Mono, monospace">Receipt</tspan></text>
+<line x1="110" y1="300" x2="110" y2="252" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="122" y="280" font-size="12" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">build_processors(rng, sleep)</text>
+<rect x="20" y="300" width="600" height="100" rx="6" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="20" y="300" width="600" height="28" rx="6" fill="#E5E7EB"/><rect x="20" y="320" width="600" height="8" fill="#E5E7EB"/>
+<line x1="20" y1="328" x2="620" y2="328" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="20" y="300" width="600" height="100" rx="6" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<text x="34" y="319" font-size="13" fill="#1F2937"><tspan font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">REGISTRY</tspan>  <tspan fill="#6B7280">(filled by <tspan font-family="Consolas, DejaVu Sans Mono, monospace">@register</tspan>)</tspan></text>
+<text x="36" y="354" font-size="12" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">"credit_card"</text>
+<line x1="130" y1="349" x2="146" y2="349" stroke="#6B7280" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+<text x="154" y="354" font-size="12" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">CardProcessor</text>
+<text x="36" y="380" font-size="12" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">"electronic"</text>
+<line x1="130" y1="375" x2="146" y2="375" stroke="#6B7280" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+<text x="154" y="380" font-size="12" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">ElectronicProcessor</text>
+<text x="316" y="354" font-size="12" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">"bank_transfer"</text>
+<line x1="422" y1="349" x2="438" y2="349" stroke="#6B7280" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+<text x="446" y="354" font-size="12" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">BankTransferProcessor</text>
+<text x="316" y="380" font-size="12" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">"mailed_check"</text>
+<line x1="422" y1="375" x2="438" y2="375" stroke="#6B7280" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+<text x="446" y="380" font-size="12" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">CheckProcessor</text>
+</svg>

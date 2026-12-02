@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="A rotation between two shapes of the same subtree. On the left, y is the root, with left child x and right subtree C, and x has subtrees A and B. Rotating right at y gives the shape on the right, where x is the root, with left subtree A and right child y, and y has subtrees B and C; rotating left at x turns it back. Three references change: the parent's, the one between x and y, and the one to B. The inorder sequence on both sides is A x B y C.">
+<title>A rotation</title>
+<rect width="640" height="300" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+</defs>
+<line x1="150" y1="34" x2="150" y2="57" stroke="#6667F4" stroke-width="2.4"/>
+<text x="150" y="28" font-size="12" fill="#6B7280" text-anchor="middle">parent</text>
+<line x1="150" y1="76" x2="100" y2="140" stroke="#6667F4" stroke-width="2.4"/>
+<line x1="150" y1="76" x2="200" y2="122" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="100" y1="140" x2="60" y2="186" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="100" y1="140" x2="140" y2="186" stroke="#6667F4" stroke-width="2.4"/>
+<path d="M200,122 L218.0,158 L182.0,158 z" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="200" y="151" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">C</text>
+<path d="M60,186 L78.0,222 L42.0,222 z" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="60" y="215" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">A</text>
+<path d="M140,186 L158.0,222 L122.0,222 z" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="140" y="215" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">B</text>
+<circle cx="150" cy="76" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="150" y="81" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">y</text>
+<circle cx="100" cy="140" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="100" y="145" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">x</text>
+<line x1="490" y1="34" x2="490" y2="57" stroke="#6667F4" stroke-width="2.4"/>
+<text x="490" y="28" font-size="12" fill="#6B7280" text-anchor="middle">parent</text>
+<line x1="490" y1="76" x2="540" y2="140" stroke="#6667F4" stroke-width="2.4"/>
+<line x1="490" y1="76" x2="440" y2="122" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="540" y1="140" x2="500" y2="186" stroke="#6667F4" stroke-width="2.4"/>
+<line x1="540" y1="140" x2="580" y2="186" stroke="#1F2937" stroke-width="1.4"/>
+<path d="M440,122 L458.0,158 L422.0,158 z" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="440" y="151" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">A</text>
+<path d="M500,186 L518.0,222 L482.0,222 z" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="500" y="215" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">B</text>
+<path d="M580,186 L598.0,222 L562.0,222 z" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="580" y="215" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">C</text>
+<circle cx="490" cy="76" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="490" y="81" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">x</text>
+<circle cx="540" cy="140" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="540" y="145" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">y</text>
+<line x1="262" y1="116" x2="378" y2="116" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="320" y="106" font-size="13" fill="#1F2937" text-anchor="middle">rotate right at <tspan font-family="Consolas, DejaVu Sans Mono, monospace">y</tspan></text>
+<line x1="378" y1="142" x2="262" y2="142" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="320" y="162" font-size="13" fill="#1F2937" text-anchor="middle">rotate left at <tspan font-family="Consolas, DejaVu Sans Mono, monospace">x</tspan></text>
+<text x="320" y="270" font-size="13" fill="#1F2937" text-anchor="middle">inorder on both sides:  <tspan font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" font-weight="600">A  x  B  y  C</tspan></text>
+</svg>

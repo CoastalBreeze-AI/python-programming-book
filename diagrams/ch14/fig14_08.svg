@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="290" viewBox="0 0 640 290" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="A directed weighted graph with edges S to A weight 2, A to T weight 1, S to B weight 3, and B to A weight -2. Because of the negative weight, the cheapest path to A is S-B-A, cost 1, and the cheapest path to T is S-B-A-T, cost 3 - 2 + 1 = 2, which is highlighted.">
+<title>A directed graph with a negative weight</title>
+<rect width="640" height="290" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#9CA3AF"/>
+  </marker>
+  <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6667F4"/>
+  </marker>
+</defs>
+<line x1="142" y1="70" x2="306" y2="70" stroke="#9CA3AF" stroke-width="2" marker-end="url(#arrow)"/>
+<g stroke="#6667F4" stroke-width="4" stroke-linejoin="round" fill="none">
+  <line x1="120" y1="92" x2="120" y2="206" marker-end="url(#arrowAccent)"/>
+  <line x1="352" y1="70" x2="516" y2="70" marker-end="url(#arrowAccent)"/>
+  <path d="M142,230 L330,230 L330,94" marker-end="url(#arrowAccent)"/>
+</g>
+<g font-family="Consolas, DejaVu Sans Mono, monospace" font-size="16" text-anchor="middle">
+  <text x="225" y="58" fill="#6B7280">2</text>
+  <text x="435" y="58" fill="#4B4FD1" font-weight="600">1</text>
+  <text x="100" y="156" fill="#4B4FD1" font-weight="600">3</text>
+  <text x="356" y="160" fill="#4B4FD1" font-weight="600">-2</text>
+</g>
+<g font-size="17" font-weight="600" text-anchor="middle">
+  <circle cx="120" cy="70" r="22" fill="#6667F4"/>
+  <text x="120" y="76" fill="#FFFFFF">S</text>
+  <circle cx="540" cy="70" r="22" fill="#6667F4"/>
+  <text x="540" y="76" fill="#FFFFFF">T</text>
+  <circle cx="330" cy="70" r="22" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+  <text x="330" y="76" fill="#1F2937">A</text>
+  <circle cx="120" cy="230" r="22" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+  <text x="120" y="236" fill="#1F2937">B</text>
+</g>
+<g font-size="13">
+  <line x1="420" y1="176" x2="450" y2="176" stroke="#6667F4" stroke-width="4" stroke-linecap="round"/>
+  <text x="458" y="180" fill="#1F2937">cheapest path</text>
+  <text x="458" y="198" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">3 - 2 + 1 = 2</text>
+  <line x1="420" y1="224" x2="450" y2="224" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="458" y="228" fill="#1F2937">other edge</text>
+</g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Königsberg as a multigraph with four land masses: A, the north bank; B, the south bank; C, the island; and D, the east island. Two bridges join A and C, two join C and B, and one each joins A and D, C and D, and B and D, seven in all. C has degree 5, and A, B, and D have degree 3, all odd.">
+<title>The seven bridges of Königsberg as a multigraph</title>
+<rect width="640" height="330" fill="#FFFFFF"/>
+<g stroke="#1F2937" stroke-width="1.6" fill="none">
+  <path d="M320,50 Q226.7,83.7 170,165"/>
+  <path d="M320,50 Q263.3,131.3 170,165"/>
+  <path d="M170,165 Q226.7,246.3 320,280"/>
+  <path d="M170,165 Q263.3,198.7 320,280"/>
+  <line x1="320" y1="50" x2="470" y2="165"/>
+  <line x1="170" y1="165" x2="470" y2="165"/>
+  <line x1="320" y1="280" x2="470" y2="165"/>
+</g>
+<g font-size="17" font-weight="600" text-anchor="middle">
+  <circle cx="320" cy="50" r="22" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+  <text x="320" y="56" fill="#1F2937">A</text>
+  <circle cx="320" cy="280" r="22" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+  <text x="320" y="286" fill="#1F2937">B</text>
+  <circle cx="470" cy="165" r="22" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+  <text x="470" y="171" fill="#1F2937">D</text>
+  <circle cx="170" cy="165" r="22" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+  <text x="170" y="171" fill="#1F2937">C</text>
+</g>
+<g font-size="13">
+  <text x="352" y="46" fill="#1F2937" text-anchor="start">north bank</text>
+  <text x="352" y="64" fill="#6B7280" text-anchor="start">degree 3</text>
+  <text x="352" y="276" fill="#1F2937" text-anchor="start">south bank</text>
+  <text x="352" y="294" fill="#6B7280" text-anchor="start">degree 3</text>
+  <text x="136" y="161" fill="#1F2937" text-anchor="end">island</text>
+  <text x="136" y="179" fill="#4B4FD1" text-anchor="end" font-weight="600">degree 5</text>
+  <text x="504" y="161" fill="#1F2937" text-anchor="start">east island</text>
+  <text x="504" y="179" fill="#6B7280" text-anchor="start">degree 3</text>
+</g>
+</svg>

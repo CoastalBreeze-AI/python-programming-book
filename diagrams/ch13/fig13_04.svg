@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="282" viewBox="0 0 640 282" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="A binary tree with root F. F has children B and G; B has children A and D; D has children C and E; G has only a right child, I; and I has only a left child, H. The leaves are A, C, E, and H; the internal nodes are F, B, D, G, and I. The longest root-to-leaf path, F, G, I, H, gives the tree height 4.">
+<title>A binary tree</title>
+<rect width="640" height="282" fill="#FFFFFF"/>
+<line x1="250" y1="50" x2="170" y2="115" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="170" y1="115" x2="130" y2="180" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="170" y1="115" x2="210" y2="180" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="210" y1="180" x2="170" y2="245" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="210" y1="180" x2="250" y2="245" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="250" y1="50" x2="330" y2="115" stroke="#6667F4" stroke-width="2.4"/>
+<line x1="330" y1="115" x2="370" y2="180" stroke="#6667F4" stroke-width="2.4"/>
+<line x1="370" y1="180" x2="330" y2="245" stroke="#6667F4" stroke-width="2.4"/>
+<circle cx="250" cy="50" r="19" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+<text x="250" y="55" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">F</text>
+<circle cx="170" cy="115" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="170" y="120" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">B</text>
+<circle cx="330" cy="115" r="19" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+<text x="330" y="120" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">G</text>
+<circle cx="130" cy="180" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="130" y="185" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">A</text>
+<circle cx="210" cy="180" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="210" y="185" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">D</text>
+<circle cx="370" cy="180" r="19" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+<text x="370" y="185" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">I</text>
+<circle cx="170" cy="245" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="170" y="250" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">C</text>
+<circle cx="250" cy="245" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="250" y="250" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">E</text>
+<circle cx="330" cy="245" r="19" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+<text x="330" y="250" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">H</text>
+<text x="40" y="55" font-size="12" fill="#6B7280">depth 0</text>
+<text x="40" y="120" font-size="12" fill="#6B7280">depth 1</text>
+<text x="40" y="185" font-size="12" fill="#6B7280">depth 2</text>
+<text x="40" y="250" font-size="12" fill="#6B7280">depth 3</text>
+<text x="430" y="55" font-size="13" fill="#1F2937">root: F</text>
+<text x="430" y="120" font-size="13" fill="#1F2937">leaves: A, C, E, H</text>
+<text x="430" y="185" font-size="13" fill="#1F2937">internal nodes: F, B, D, G, I</text>
+<text x="430" y="250" font-size="13" fill="#4B4FD1" font-weight="600">height: 4 (F, G, I, H)</text>
+</svg>

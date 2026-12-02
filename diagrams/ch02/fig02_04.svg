@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The 36-byte integer object for 2 to the 60th in 64-bit CPython 3.14. At offset 0, ob_refcnt, 8 bytes, the number of references to the object. At 8, ob_type, 8 bytes, a pointer to the type object int. At 16, lv_tag, 8 bytes, the number of digits, 3, and the sign. At 24, 28, and 32, digit 0, digit 1, and digit 2, 4 bytes each, hold bits 0 to 29, 30 to 59, and 60 to 89 of the absolute value: 0, 0, and 1.">
+<title>The layout of an integer object</title>
+<rect width="640" height="300" fill="#FFFFFF"/>
+<!-- headers -->
+<g font-size="12" fill="#6B7280" letter-spacing="1">
+  <text x="58" y="26" text-anchor="end">OFFSET</text>
+  <text x="74" y="26">FIELD</text>
+  <text x="264" y="26" text-anchor="end">SIZE</text>
+  <text x="290" y="26">CONTENTS FOR THE VALUE <tspan font-family="Consolas, DejaVu Sans Mono, monospace" letter-spacing="0" font-size="13">2**60</tspan></text>
+</g>
+<!-- block: 5 units per byte; rows from y=40 -->
+<rect x="66" y="40" width="204" height="40" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="66" y="80" width="204" height="40" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="66" y="120" width="204" height="40" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="66" y="160" width="204" height="24" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="66" y="184" width="204" height="24" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="66" y="208" width="204" height="24" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+<!-- offsets on the boundaries -->
+<g font-family="Consolas, DejaVu Sans Mono, monospace" font-size="13" fill="#6B7280" text-anchor="end">
+  <text x="58" y="44">0</text>
+  <text x="58" y="84">8</text>
+  <text x="58" y="124">16</text>
+  <text x="58" y="164">24</text>
+  <text x="58" y="188">28</text>
+  <text x="58" y="212">32</text>
+  <text x="58" y="236">36</text>
+</g>
+<!-- field names -->
+<g font-family="Consolas, DejaVu Sans Mono, monospace" font-size="14" fill="#1F2937">
+  <text x="78" y="65">ob_refcnt</text>
+  <text x="78" y="105">ob_type</text>
+  <text x="78" y="145">lv_tag</text>
+  <text x="78" y="177">digit[0]</text>
+  <text x="78" y="201">digit[1]</text>
+  <text x="78" y="225" font-weight="600">digit[2]</text>
+</g>
+<g font-size="12" fill="#6B7280" text-anchor="end">
+  <text x="262" y="64">8 bytes</text>
+  <text x="262" y="104">8 bytes</text>
+  <text x="262" y="144">8 bytes</text>
+  <text x="262" y="176">4 bytes</text>
+  <text x="262" y="200">4 bytes</text>
+  <text x="262" y="224" fill="#4B4FD1">4 bytes</text>
+</g>
+<!-- contents -->
+<g font-size="13" fill="#1F2937">
+  <text x="290" y="65">number of references to this object</text>
+  <text x="290" y="105">pointer to the type object <tspan font-family="Consolas, DejaVu Sans Mono, monospace">int</tspan></text>
+  <text x="290" y="145">number of digits (3) and the sign</text>
+  <text x="290" y="177">bits  0 to 29 of |value|</text>
+  <text x="290" y="201">bits 30 to 59 of |value|</text>
+  <text x="290" y="225">bits 60 to 89 of |value|</text>
+</g>
+<g font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" fill="#1F2937">
+  <text x="460" y="177">= 0</text>
+  <text x="460" y="201">= 0</text>
+  <text x="460" y="225" fill="#4B4FD1" font-weight="600">= 1</text>
+</g>
+<!-- total -->
+<path d="M66,244 L66,250 L270,250 L270,244" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+<text x="168" y="272" font-size="14" font-weight="600" fill="#1F2937" text-anchor="middle">36 bytes</text>
+</svg>

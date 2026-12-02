@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="A chained hash table with eight buckets numbered 0 to 7. Bucket 3 holds a chain of three pairs, (3, 300), (11, 1100), and (19, 1900), because 3, 11, and 19 all leave remainder 3 when divided by 8. Bucket 6 holds (6, 600). The other buckets are empty.">
+<title>A chained hash table with eight buckets</title>
+<rect width="640" height="340" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+</defs>
+<text x="70" y="26" font-size="12" fill="#6B7280" letter-spacing="1" text-anchor="middle">BUCKETS</text>
+<text x="150" y="26" font-size="12" fill="#6B7280" letter-spacing="1">CHAINS  (LISTS OF KEY, VALUE PAIRS)</text>
+<g font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" text-anchor="middle">
+  <!-- bucket column: 8 cells, 34 high, from y=40 -->
+  <rect x="45" y="40" width="50" height="272" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <line x1="45" y1="74" x2="95" y2="74" stroke="#1F2937" stroke-width="1"/>
+  <line x1="45" y1="108" x2="95" y2="108" stroke="#1F2937" stroke-width="1"/>
+  <line x1="45" y1="142" x2="95" y2="142" stroke="#1F2937" stroke-width="1"/>
+  <line x1="45" y1="176" x2="95" y2="176" stroke="#1F2937" stroke-width="1"/>
+  <line x1="45" y1="210" x2="95" y2="210" stroke="#1F2937" stroke-width="1"/>
+  <line x1="45" y1="244" x2="95" y2="244" stroke="#1F2937" stroke-width="1"/>
+  <line x1="45" y1="278" x2="95" y2="278" stroke="#1F2937" stroke-width="1"/>
+  <rect x="45" y="142" width="50" height="34" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+  <text x="70" y="62" fill="#1F2937">0</text>
+  <text x="70" y="96" fill="#1F2937">1</text>
+  <text x="70" y="130" fill="#1F2937">2</text>
+  <text x="70" y="164" fill="#1F2937" font-weight="600">3</text>
+  <text x="70" y="198" fill="#1F2937">4</text>
+  <text x="70" y="232" fill="#1F2937">5</text>
+  <text x="70" y="266" fill="#1F2937">6</text>
+  <text x="70" y="300" fill="#1F2937">7</text>
+  <!-- empty chains -->
+  <text x="140" y="62" fill="#9CA3AF">[ ]</text>
+  <text x="140" y="96" fill="#9CA3AF">[ ]</text>
+  <text x="140" y="130" fill="#9CA3AF">[ ]</text>
+  <text x="140" y="198" fill="#9CA3AF">[ ]</text>
+  <text x="140" y="232" fill="#9CA3AF">[ ]</text>
+  <text x="140" y="300" fill="#9CA3AF">[ ]</text>
+  <!-- bucket 3's chain -->
+  <line x1="95" y1="159" x2="123" y2="159" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="126" y="145" width="390" height="28" rx="4" fill="#ECECFE" stroke="#6667F4" stroke-width="2"/>
+  <line x1="246" y1="145" x2="246" y2="173" stroke="#6667F4" stroke-width="1.5"/>
+  <line x1="381" y1="145" x2="381" y2="173" stroke="#6667F4" stroke-width="1.5"/>
+  <text x="186" y="164" fill="#1F2937">(3, 300)</text>
+  <text x="313" y="164" fill="#1F2937">(11, 1100)</text>
+  <text x="448" y="164" fill="#1F2937">(19, 1900)</text>
+  <!-- bucket 6's chain -->
+  <line x1="95" y1="261" x2="123" y2="261" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="126" y="247" width="120" height="28" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="186" y="266" fill="#1F2937">(6, 600)</text>
+</g>
+<text x="530" y="152" font-size="12" fill="#4B4FD1">three keys collide:</text>
+<text x="530" y="170" font-size="12" fill="#4B4FD1" font-family="Consolas, DejaVu Sans Mono, monospace">k % 8 == 3</text>
+</svg>

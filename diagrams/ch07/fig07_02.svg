@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="186" viewBox="0 0 640 186" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The name ticket refers to the str object Error code E404 when playing. The name louder refers to a new str object, ERROR CODE E404 WHEN PLAYING. The original string is unchanged.">
+<title>upper returns a new string</title>
+<rect width="640" height="186" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+</defs>
+<text x="105" y="30" font-size="12" fill="#6B7280" text-anchor="middle" letter-spacing="1">NAMES</text>
+<text x="435" y="30" font-size="12" fill="#6B7280" text-anchor="middle" letter-spacing="1">OBJECTS</text>
+<rect x="40" y="56" width="130" height="38" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="105" y="80" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">ticket</text>
+<rect x="40" y="122" width="130" height="38" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="105" y="146" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">louder</text>
+<line x1="170" y1="75" x2="266" y2="75" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="170" y1="141" x2="266" y2="141" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="270" y="46" width="330" height="58" rx="8" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="284" y="64" font-size="12" fill="#6B7280">str</text>
+<text x="435" y="88" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">"Error code E404 when playing"</text>
+<rect x="270" y="112" width="330" height="58" rx="8" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+<text x="284" y="130" font-size="12" fill="#4B4FD1">str</text>
+<text x="586" y="130" font-size="12" fill="#4B4FD1" text-anchor="end" font-weight="600">new object</text>
+<text x="435" y="154" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">"ERROR CODE E404 WHEN PLAYING"</text>
+</svg>

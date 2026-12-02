@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="130" viewBox="0 0 640 130" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The slice a[lo:hi] during a three-way partition, in four regions: from lo to lt, items less than the pivot; from lt to i, items equal to the pivot; from i to gt, items not yet seen; and from gt to hi, items greater than the pivot.">
+<title>The regions of a three-way partition</title>
+<rect width="640" height="130" fill="#FFFFFF"/>
+<rect x="60" y="66" width="130" height="44" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="190" y="66" width="130" height="44" fill="#E5E7EB" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="450" y="66" width="130" height="44" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="320" y="66" width="130" height="44" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+<text x="125.0" y="93" font-size="14" fill="#1F2937" text-anchor="middle"><tspan font-family="Consolas, DejaVu Sans Mono, monospace">&lt;</tspan> pivot</text>
+<text x="255.0" y="93" font-size="14" fill="#1F2937" text-anchor="middle"><tspan font-family="Consolas, DejaVu Sans Mono, monospace">==</tspan> pivot</text>
+<text x="385.0" y="93" font-size="14" fill="#4B4FD1" text-anchor="middle" font-weight="600">not yet seen</text>
+<text x="515.0" y="93" font-size="14" fill="#1F2937" text-anchor="middle"><tspan font-family="Consolas, DejaVu Sans Mono, monospace">&gt;</tspan> pivot</text>
+<line x1="60" y1="46" x2="60" y2="66" stroke="#1F2937" stroke-width="1.2"/>
+<text x="60" y="38" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">lo</text>
+<line x1="190" y1="46" x2="190" y2="66" stroke="#1F2937" stroke-width="1.2"/>
+<text x="190" y="38" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">lt</text>
+<line x1="320" y1="46" x2="320" y2="66" stroke="#6667F4" stroke-width="2.2"/>
+<text x="320" y="38" font-size="15" fill="#4B4FD1" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">i</text>
+<line x1="450" y1="46" x2="450" y2="66" stroke="#1F2937" stroke-width="1.2"/>
+<text x="450" y="38" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">gt</text>
+<line x1="580" y1="46" x2="580" y2="66" stroke="#1F2937" stroke-width="1.2"/>
+<text x="580" y="38" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">hi</text>
+</svg>

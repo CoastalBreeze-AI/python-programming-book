@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="An eight-slot table filled by linear probing. Key 3 goes to its empty home slot 3. Key 11 hashes to slot 3, finds it taken, and takes slot 4. Key 19 hashes to slot 3, finds slots 3 and 4 taken, and takes slot 5. Key 6 goes to its empty home slot 6.">
+<title>Open addressing with linear probing</title>
+<rect width="640" height="340" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6667F4"/>
+  </marker>
+</defs>
+<text x="24" y="26" font-size="12" fill="#6B7280" letter-spacing="1">THE TABLE AFTER FOUR INSERTS</text>
+<!-- column guides -->
+<g stroke="#D1D5DB" stroke-width="1.2" stroke-dasharray="4 4">
+  <line x1="207" y1="98" x2="207" y2="326"/>
+  <line x1="261" y1="98" x2="261" y2="326"/>
+  <line x1="315" y1="98" x2="315" y2="326"/>
+  <line x1="369" y1="98" x2="369" y2="326"/>
+  <line x1="423" y1="98" x2="423" y2="326"/>
+  <line x1="477" y1="98" x2="477" y2="326"/>
+  <line x1="531" y1="98" x2="531" y2="326"/>
+  <line x1="585" y1="98" x2="585" y2="326"/>
+</g>
+<!-- the table -->
+<text x="168" y="50" font-size="12" fill="#6B7280" text-anchor="end">slot</text>
+<text x="168" y="80" font-size="12" fill="#6B7280" text-anchor="end">key</text>
+<g font-family="Consolas, DejaVu Sans Mono, monospace" text-anchor="middle">
+  <g font-size="13" fill="#6B7280">
+    <text x="207" y="50">0</text><text x="261" y="50">1</text><text x="315" y="50">2</text><text x="369" y="50">3</text>
+    <text x="423" y="50">4</text><text x="477" y="50">5</text><text x="531" y="50">6</text><text x="585" y="50">7</text>
+  </g>
+  <rect x="180" y="58" width="432" height="38" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.2"/>
+  <rect x="342" y="58" width="54" height="38" fill="#F3F4F6"/>
+  <rect x="504" y="58" width="54" height="38" fill="#F3F4F6"/>
+  <rect x="396" y="58" width="108" height="38" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+  <g stroke="#1F2937" stroke-width="1">
+    <line x1="234" y1="58" x2="234" y2="96"/><line x1="288" y1="58" x2="288" y2="96"/>
+    <line x1="342" y1="58" x2="342" y2="96"/><line x1="396" y1="58" x2="396" y2="96"/>
+    <line x1="504" y1="58" x2="504" y2="96"/><line x1="558" y1="58" x2="558" y2="96"/>
+  </g>
+  <line x1="450" y1="58" x2="450" y2="96" stroke="#6667F4" stroke-width="1.5"/>
+  <rect x="180" y="58" width="432" height="38" fill="none" stroke="#1F2937" stroke-width="1.2"/>
+  <rect x="396" y="58" width="108" height="38" fill="none" stroke="#6667F4" stroke-width="2.2"/>
+  <g font-size="16" fill="#1F2937">
+    <text x="369" y="83">3</text><text x="423" y="83" font-weight="600">11</text>
+    <text x="477" y="83" font-weight="600">19</text><text x="531" y="83">6</text>
+  </g>
+</g>
+<text x="24" y="128" font-size="12" fill="#6B7280" letter-spacing="1">INSERTS, IN ORDER</text>
+<!-- row labels -->
+<g font-family="Consolas, DejaVu Sans Mono, monospace">
+  <text x="24" y="166" font-size="14" fill="#1F2937">insert 3</text>
+  <text x="24" y="183" font-size="12" fill="#6B7280">slot 3 is empty</text>
+  <text x="24" y="214" font-size="14" fill="#1F2937">insert 11</text>
+  <text x="24" y="231" font-size="12" fill="#6B7280">11 % 8 = 3</text>
+  <text x="24" y="262" font-size="14" fill="#1F2937">insert 19</text>
+  <text x="24" y="279" font-size="12" fill="#6B7280">19 % 8 = 3</text>
+  <text x="24" y="310" font-size="14" fill="#1F2937">insert 6</text>
+  <text x="24" y="327" font-size="12" fill="#6B7280">6 % 8 = 6</text>
+</g>
+<!-- probe chips -->
+<g font-family="Consolas, DejaVu Sans Mono, monospace" text-anchor="middle">
+  <!-- insert 3 -->
+  <rect x="349" y="158" width="40" height="26" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="369" y="176" font-size="15" fill="#1F2937">3</text>
+  <!-- insert 11 -->
+  <rect x="349" y="206" width="40" height="26" rx="4" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+  <text x="369" y="223" font-size="11" fill="#6B7280" font-family="Segoe UI, Helvetica, Arial, sans-serif">taken</text>
+  <rect x="403" y="206" width="40" height="26" rx="4" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+  <text x="423" y="224" font-size="15" fill="#1F2937" font-weight="600">11</text>
+  <!-- insert 19 -->
+  <rect x="349" y="254" width="40" height="26" rx="4" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+  <text x="369" y="271" font-size="11" fill="#6B7280" font-family="Segoe UI, Helvetica, Arial, sans-serif">taken</text>
+  <rect x="403" y="254" width="40" height="26" rx="4" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.2"/>
+  <text x="423" y="271" font-size="11" fill="#6B7280" font-family="Segoe UI, Helvetica, Arial, sans-serif">taken</text>
+  <rect x="457" y="254" width="40" height="26" rx="4" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+  <text x="477" y="272" font-size="15" fill="#1F2937" font-weight="600">19</text>
+  <!-- insert 6 -->
+  <rect x="511" y="302" width="40" height="26" rx="4" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="531" y="320" font-size="15" fill="#1F2937">6</text>
+</g>
+<!-- probe hops: try the next slot -->
+<g fill="none" stroke="#6667F4" stroke-width="2.2">
+  <path d="M378,205 C386,190 406,190 414,203" marker-end="url(#arrowAccent)"/>
+  <path d="M378,253 C386,238 406,238 414,251" marker-end="url(#arrowAccent)"/>
+  <path d="M432,253 C440,238 460,238 468,251" marker-end="url(#arrowAccent)"/>
+</g>
+<text x="612" y="214" font-size="12" fill="#4B4FD1" text-anchor="end">try the</text>
+<text x="612" y="230" font-size="12" fill="#4B4FD1" text-anchor="end">next slot</text>
+</svg>

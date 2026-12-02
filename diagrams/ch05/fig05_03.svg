@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Left, built by repeating one row three times: grid's three elements all refer to one row, 1, 0, 0. Right, built by a comprehension that makes a new row each time: grid's three elements refer to three separate rows, 1, 0, 0 and 0, 0, 0 and 0, 0, 0.">
+<title>One shared row, and three separate rows</title>
+<rect width="640" height="250" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+  <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6667F4"/>
+  </marker>
+</defs>
+<line x1="320" y1="20" x2="320" y2="230" stroke="#D1D5DB" stroke-width="1.2"/>
+<!-- names -->
+<g font-family="Consolas, DejaVu Sans Mono, monospace" font-size="14" fill="#1F2937" text-anchor="middle">
+  <rect x="20" y="30" width="60" height="28" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="50" y="49">grid</text>
+  <rect x="336" y="30" width="60" height="28" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="366" y="49">grid</text>
+</g>
+<line x1="80" y1="44" x2="118" y2="44" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="396" y1="44" x2="422" y2="44" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<!-- outer lists: 3 cells of 36 -->
+<g fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2">
+  <rect x="120" y="29" width="108" height="30" rx="3"/>
+  <rect x="424" y="29" width="108" height="30" rx="3"/>
+</g>
+<g stroke="#1F2937" stroke-width="1">
+  <path d="M156,29 V59 M192,29 V59 M460,29 V59 M496,29 V59"/>
+</g>
+<!-- left: one shared row -->
+<g fill="#6667F4"><circle cx="138" cy="44" r="3.5"/><circle cx="174" cy="44" r="3.5"/><circle cx="210" cy="44" r="3.5"/></g>
+<g stroke="#6667F4" stroke-width="2.4" fill="none" marker-end="url(#arrowAccent)">
+  <path d="M138,44 L138,136"/>
+  <path d="M174,44 L174,136"/>
+  <path d="M210,44 L210,136"/>
+</g>
+<g font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" fill="#1F2937" text-anchor="middle">
+  <rect x="120" y="140" width="108" height="32" rx="3" fill="#ECECFE" stroke="#6667F4" stroke-width="2.2"/>
+  <path d="M156,140 V172 M192,140 V172" stroke="#6667F4" stroke-width="1.2"/>
+  <text x="138" y="161" font-weight="600">1</text><text x="174" y="161">0</text><text x="210" y="161">0</text>
+</g>
+<!-- right: three rows, 3 cells of 24 -->
+<g fill="#1F2937"><circle cx="442" cy="44" r="3"/><circle cx="478" cy="44" r="3"/><circle cx="514" cy="44" r="3"/></g>
+<g stroke="#1F2937" stroke-width="1.5" fill="none" marker-end="url(#arrow)">
+  <path d="M442,44 C442,100 388,100 388,136"/>
+  <path d="M478,44 L478,136"/>
+  <path d="M514,44 C514,100 568,100 568,136"/>
+</g>
+<g font-family="Consolas, DejaVu Sans Mono, monospace" font-size="15" fill="#1F2937" text-anchor="middle">
+  <rect x="352" y="140" width="72" height="32" rx="3" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <rect x="442" y="140" width="72" height="32" rx="3" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <rect x="532" y="140" width="72" height="32" rx="3" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <path d="M376,140 V172 M400,140 V172 M466,140 V172 M490,140 V172 M556,140 V172 M580,140 V172" stroke="#1F2937" stroke-width="1"/>
+  <text x="364" y="161">1</text><text x="388" y="161">0</text><text x="412" y="161">0</text>
+  <text x="454" y="161">0</text><text x="478" y="161">0</text><text x="502" y="161">0</text>
+  <text x="544" y="161">0</text><text x="568" y="161">0</text><text x="592" y="161">0</text>
+</g>
+<!-- the expressions -->
+<g font-family="Consolas, DejaVu Sans Mono, monospace" font-size="14" fill="#1F2937" text-anchor="middle">
+  <text x="170" y="214">[[0] * 3] * 3</text>
+  <text x="478" y="214">[[0] * 3 for _ in range(3)]</text>
+</g>
+</svg>

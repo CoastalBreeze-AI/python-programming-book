@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="A loop as a flowchart. From precondition P, initialization makes the invariant I true. Then the loop tests condition B. If B is true, the body runs, keeping I true and decreasing the variant t, which stays at least 0, and control returns to the test. If B is false, I and not B hold, which give the postcondition Q.">
+<title>A loop with its invariant, condition, and variant</title>
+<rect width="640" height="320" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+  <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6667F4"/>
+  </marker>
+</defs>
+<g font-size="14" fill="#1F2937" text-anchor="middle">
+  <!-- precondition -->
+  <rect x="120" y="16" width="160" height="32" rx="16" fill="#E5E7EB" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="200" y="37">precondition <tspan font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">P</tspan></text>
+  <!-- initialize -->
+  <rect x="100" y="70" width="200" height="32" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="200" y="91">initialize: make <tspan font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">I</tspan> true</text>
+  <!-- test -->
+  <path d="M200,126 L290,162 L200,198 L110,162 z" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+  <text x="200" y="167">test condition <tspan font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">B</tspan></text>
+  <!-- body -->
+  <rect x="100" y="230" width="200" height="54" rx="6" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+  <text x="200" y="252">body: keeps <tspan font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">I</tspan> true,</text>
+  <text x="200" y="273">decreases variant <tspan font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">t &gt;= 0</tspan></text>
+  <!-- exit -->
+  <rect x="420" y="146" width="160" height="32" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="500" y="167"><tspan font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">I</tspan> and not <tspan font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">B</tspan></text>
+  <rect x="420" y="240" width="160" height="32" rx="16" fill="#E5E7EB" stroke="#1F2937" stroke-width="1.2"/>
+  <text x="500" y="261">postcondition <tspan font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">Q</tspan></text>
+</g>
+<!-- flow -->
+<g stroke="#1F2937" stroke-width="1.5" fill="none" marker-end="url(#arrow)">
+  <line x1="200" y1="48" x2="200" y2="68"/>
+  <line x1="200" y1="102" x2="200" y2="124"/>
+  <line x1="290" y1="162" x2="418" y2="162"/>
+  <line x1="500" y1="178" x2="500" y2="238"/>
+</g>
+<line x1="200" y1="198" x2="200" y2="228" stroke="#6667F4" stroke-width="2.4" marker-end="url(#arrowAccent)"/>
+<path d="M100,257 L56,257 L56,162 L106,162" fill="none" stroke="#6667F4" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrowAccent)"/>
+<g font-size="13" font-style="italic">
+  <text x="354" y="154" fill="#1F2937" text-anchor="middle">false</text>
+  <text x="210" y="219" fill="#4B4FD1">true</text>
+</g>
+</svg>

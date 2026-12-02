@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="626" viewBox="0 0 640 626" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The three cases of deleting from a binary search tree. Case 1, the leaf C: D with children C and E becomes D with only E. Case 2, G with one child: in F, B, G, where G's right child I has left child H, I takes G's place, so F's children are B and I, with H under I. Case 3, B with two children: in the tree F with children B and G, B with children A and D, and D with children C and E, B's successor C takes B's place, and C's old node is removed, leaving D with only E.">
+<title>The three cases of deletion from a search tree</title>
+<rect width="640" height="626" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+</defs>
+<text x="30" y="66" font-size="12" fill="#6B7280" letter-spacing="1">CASE 1</text>
+<text x="30" y="86" font-size="13" fill="#1F2937">leaf <tspan font-family="Consolas, DejaVu Sans Mono, monospace">C</tspan></text>
+<line x1="370" y1="64" x2="440" y2="64" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="30" y="202" font-size="12" fill="#6B7280" letter-spacing="1">CASE 2</text>
+<text x="30" y="222" font-size="13" fill="#1F2937"><tspan font-family="Consolas, DejaVu Sans Mono, monospace">G</tspan>, one child</text>
+<line x1="370" y1="200" x2="440" y2="200" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="30" y="432" font-size="12" fill="#6B7280" letter-spacing="1">CASE 3</text>
+<text x="30" y="452" font-size="13" fill="#1F2937"><tspan font-family="Consolas, DejaVu Sans Mono, monospace">B</tspan>, two children</text>
+<line x1="370" y1="430" x2="440" y2="430" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="30" y1="150" x2="610" y2="150" stroke="#D1D5DB" stroke-width="1.2"/>
+<line x1="30" y1="395" x2="610" y2="395" stroke="#D1D5DB" stroke-width="1.2"/>
+<line x1="290" y1="64" x2="250" y2="116" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="290" y1="64" x2="330" y2="116" stroke="#1F2937" stroke-width="1.4"/>
+<circle cx="290" cy="64" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="290" y="69" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">D</text>
+<circle cx="250" cy="116" r="19" fill="#6667F4"/>
+<text x="250" y="121" font-size="15" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">C</text>
+<circle cx="330" cy="116" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="330" y="121" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">E</text>
+<line x1="515" y1="64" x2="555" y2="116" stroke="#1F2937" stroke-width="1.4"/>
+<circle cx="515" cy="64" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="515" y="69" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">D</text>
+<circle cx="555" cy="116" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="555" y="121" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">E</text>
+<line x1="290" y1="200" x2="240" y2="252" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="290" y1="200" x2="340" y2="252" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="340" y1="252" x2="380" y2="304" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="380" y1="304" x2="350" y2="356" stroke="#1F2937" stroke-width="1.4"/>
+<circle cx="290" cy="200" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="290" y="205" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">F</text>
+<circle cx="240" cy="252" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="240" y="257" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">B</text>
+<circle cx="340" cy="252" r="19" fill="#6667F4"/>
+<text x="340" y="257" font-size="15" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">G</text>
+<circle cx="380" cy="304" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="380" y="309" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">I</text>
+<circle cx="350" cy="356" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="350" y="361" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">H</text>
+<line x1="515" y1="200" x2="465" y2="252" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="565" y1="252" x2="535" y2="304" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="515" y1="200" x2="565" y2="252" stroke="#6667F4" stroke-width="2.4"/>
+<circle cx="515" cy="200" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="515" y="205" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">F</text>
+<circle cx="465" cy="252" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="465" y="257" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">B</text>
+<circle cx="565" cy="252" r="19" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+<text x="565" y="257" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">I</text>
+<circle cx="535" cy="304" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="535" y="309" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">H</text>
+<line x1="290" y1="430" x2="240" y2="482" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="290" y1="430" x2="340" y2="482" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="240" y1="482" x2="205" y2="534" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="240" y1="482" x2="275" y2="534" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="275" y1="534" x2="245" y2="586" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="275" y1="534" x2="305" y2="586" stroke="#1F2937" stroke-width="1.4"/>
+<circle cx="290" cy="430" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="290" y="435" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">F</text>
+<circle cx="240" cy="482" r="19" fill="#6667F4"/>
+<text x="240" y="487" font-size="15" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">B</text>
+<circle cx="340" cy="482" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="340" y="487" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">G</text>
+<circle cx="205" cy="534" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="205" y="539" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">A</text>
+<circle cx="275" cy="534" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="275" y="539" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">D</text>
+<circle cx="245" cy="586" r="19" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+<text x="245" y="591" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">C</text>
+<circle cx="305" cy="586" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="305" y="591" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">E</text>
+<line x1="515" y1="430" x2="465" y2="482" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="515" y1="430" x2="565" y2="482" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="465" y1="482" x2="430" y2="534" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="465" y1="482" x2="500" y2="534" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="500" y1="534" x2="530" y2="586" stroke="#1F2937" stroke-width="1.4"/>
+<circle cx="515" cy="430" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="515" y="435" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">F</text>
+<circle cx="465" cy="482" r="19" fill="#ECECFE" stroke="#6667F4" stroke-width="2.4"/>
+<text x="465" y="487" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">C</text>
+<circle cx="565" cy="482" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="565" y="487" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">G</text>
+<circle cx="430" cy="534" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="430" y="539" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">A</text>
+<circle cx="500" cy="534" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="500" y="539" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">D</text>
+<circle cx="530" cy="586" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="530" y="591" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">E</text>
+</svg>

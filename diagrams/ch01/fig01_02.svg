@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="236" viewBox="0 0 640 236" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="CPython's stages, left to right. The tokenizer, module tokenize, turns the source text total = price * 3 + fee into tokens such as NAME total, OP =, and NAME price. The parser, module ast, builds an abstract syntax tree, Assign. The compiler, module dis, produces bytecode such as LOAD_NAME, BINARY_OP, and STORE_NAME. The interpreter loop, written in C, is the virtual machine that runs the bytecode.">
+<title>The stages of running a Python program</title>
+<rect width="640" height="236" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6667F4"/>
+  </marker>
+</defs>
+<!-- column headers -->
+<g font-size="12" fill="#6B7280" letter-spacing="1" text-anchor="middle">
+  <text x="78" y="42">SOURCE TEXT</text>
+  <text x="208" y="42">TOKENS</text>
+  <text x="328" y="26">ABSTRACT</text>
+  <text x="328" y="42">SYNTAX TREE</text>
+  <text x="446" y="42">BYTECODE</text>
+  <text x="568" y="42">RESULT</text>
+</g>
+<!-- boxes, 108 wide -->
+<g stroke="#1F2937" stroke-width="1.2" fill="#F3F4F6">
+  <rect x="20" y="54" width="116" height="96" rx="6"/>
+  <rect x="154" y="54" width="108" height="96" rx="6"/>
+  <rect x="280" y="54" width="96" height="96" rx="6"/>
+  <rect x="394" y="54" width="104" height="96" rx="6"/>
+  <rect x="516" y="54" width="104" height="96" rx="6"/>
+</g>
+<g font-family="Consolas, DejaVu Sans Mono, monospace" font-size="13" fill="#1F2937">
+  <text x="28" y="94">"total = price</text>
+  <text x="28" y="112">&#160;* 3 + fee"</text>
+  <text x="164" y="78">NAME 'total'</text>
+  <text x="164" y="97">OP '='</text>
+  <text x="164" y="116">NAME 'price'</text>
+  <text x="164" y="135" fill="#6B7280">...</text>
+  <text x="328" y="106" text-anchor="middle">Assign(...)</text>
+  <text x="406" y="87">LOAD_NAME</text>
+  <text x="406" y="106">BINARY_OP</text>
+  <text x="406" y="125">STORE_NAME</text>
+</g>
+<g font-size="13" fill="#1F2937" text-anchor="middle">
+  <text x="568" y="88">the virtual</text>
+  <text x="568" y="106">machine runs</text>
+  <text x="568" y="124">the bytecode</text>
+</g>
+<!-- stage arrows -->
+<g stroke="#6667F4" stroke-width="2.4" marker-end="url(#arrowAccent)">
+  <line x1="138" y1="102" x2="152" y2="102"/>
+  <line x1="264" y1="102" x2="278" y2="102"/>
+  <line x1="378" y1="102" x2="392" y2="102"/>
+  <line x1="500" y1="102" x2="514" y2="102"/>
+</g>
+<!-- stage names under the arrows -->
+<g stroke="#6667F4" stroke-width="1.2" stroke-dasharray="3 3">
+  <line x1="145" y1="110" x2="145" y2="172"/>
+  <line x1="271" y1="110" x2="271" y2="172"/>
+  <line x1="385" y1="110" x2="385" y2="172"/>
+  <line x1="507" y1="110" x2="507" y2="172"/>
+</g>
+<g font-size="13" font-weight="600" fill="#4B4FD1" text-anchor="middle">
+  <text x="145" y="192">tokenizer</text>
+  <text x="271" y="192">parser</text>
+  <text x="385" y="192">compiler</text>
+  <text x="507" y="192">interpreter loop</text>
+</g>
+<g font-size="12" fill="#6B7280" text-anchor="middle">
+  <text x="145" y="212">(module <tspan font-family="Consolas, DejaVu Sans Mono, monospace">tokenize</tspan>)</text>
+  <text x="271" y="212">(module <tspan font-family="Consolas, DejaVu Sans Mono, monospace">ast</tspan>)</text>
+  <text x="385" y="212">(module <tspan font-family="Consolas, DejaVu Sans Mono, monospace">dis</tspan>)</text>
+  <text x="507" y="212">(written in C)</text>
+</g>
+</svg>

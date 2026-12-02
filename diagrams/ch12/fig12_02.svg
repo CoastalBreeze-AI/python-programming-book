@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="338" viewBox="0 0 640 338" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The recursion tree of T(n) = 2T(n/2) + n. Level 0 is one call doing n work, level 1 is two calls of n/2, level 2 is four calls of n/4, and so on down to level log2 n, where every call has size 1. Each level does n work in all, so the total over log2 n + 1 levels is n log2 n + n.">
+<title>The recursion tree of 2T(n/2) + n</title>
+<rect width="640" height="338" fill="#FFFFFF"/>
+<text x="40" y="24" font-size="12" fill="#6B7280" letter-spacing="1">LEVEL</text>
+<text x="280" y="24" font-size="12" fill="#6B7280" letter-spacing="1" text-anchor="middle">CALLS AND THEIR OWN WORK</text>
+<text x="560" y="24" font-size="12" fill="#6B7280" letter-spacing="1" text-anchor="middle">WORK ON LEVEL</text>
+<line x1="280" y1="60" x2="180" y2="124" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="280" y1="60" x2="380" y2="124" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="180" y1="124" x2="130" y2="188" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="180" y1="124" x2="230" y2="188" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="380" y1="124" x2="330" y2="188" stroke="#1F2937" stroke-width="1.4"/>
+<line x1="380" y1="124" x2="430" y2="188" stroke="#1F2937" stroke-width="1.4"/>
+<circle cx="280" cy="60" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="280" y="65" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">n</text>
+<circle cx="180" cy="124" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="180" y="129" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">n/2</text>
+<circle cx="380" cy="124" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="380" y="129" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">n/2</text>
+<circle cx="130" cy="188" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="130" y="193" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">n/4</text>
+<text x="130" y="238" font-size="15" fill="#9CA3AF" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">...</text>
+<circle cx="230" cy="188" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="230" y="193" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">n/4</text>
+<text x="230" y="238" font-size="15" fill="#9CA3AF" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">...</text>
+<circle cx="330" cy="188" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="330" y="193" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">n/4</text>
+<text x="330" y="238" font-size="15" fill="#9CA3AF" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">...</text>
+<circle cx="430" cy="188" r="19" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="430" y="193" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">n/4</text>
+<text x="430" y="238" font-size="15" fill="#9CA3AF" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">...</text>
+<circle cx="100" cy="276" r="15" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="100" y="281" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">1</text>
+<circle cx="136" cy="276" r="15" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="136" y="281" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">1</text>
+<circle cx="172" cy="276" r="15" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="172" y="281" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">1</text>
+<circle cx="208" cy="276" r="15" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="208" y="281" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">1</text>
+<circle cx="352" cy="276" r="15" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="352" y="281" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">1</text>
+<circle cx="388" cy="276" r="15" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="388" y="281" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">1</text>
+<circle cx="424" cy="276" r="15" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="424" y="281" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">1</text>
+<circle cx="460" cy="276" r="15" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.4"/>
+<text x="460" y="281" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">1</text>
+<text x="280" y="281" font-size="15" fill="#9CA3AF" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">. . .</text>
+<text x="48" y="65" font-size="14" fill="#6B7280" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">0</text>
+<text x="48" y="129" font-size="14" fill="#6B7280" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">1</text>
+<text x="48" y="193" font-size="14" fill="#6B7280" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">2</text>
+<text x="48" y="238" font-size="15" fill="#9CA3AF" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">...</text>
+<text x="48" y="281" font-size="14" fill="#6B7280" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">log₂ n</text>
+<rect x="540" y="45" width="40" height="30" rx="6" fill="#ECECFE" stroke="#6667F4" stroke-width="2"/>
+<text x="560" y="65" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">n</text>
+<rect x="540" y="109" width="40" height="30" rx="6" fill="#ECECFE" stroke="#6667F4" stroke-width="2"/>
+<text x="560" y="129" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">n</text>
+<rect x="540" y="173" width="40" height="30" rx="6" fill="#ECECFE" stroke="#6667F4" stroke-width="2"/>
+<text x="560" y="193" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">n</text>
+<rect x="540" y="261" width="40" height="30" rx="6" fill="#ECECFE" stroke="#6667F4" stroke-width="2"/>
+<text x="560" y="281" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">n</text>
+<text x="560" y="238" font-size="15" fill="#9CA3AF" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">...</text>
+<line x1="330" y1="302" x2="620" y2="302" stroke="#1F2937" stroke-width="1.2"/>
+<text x="620" y="324" font-size="13" fill="#1F2937" text-anchor="end">total over <tspan font-family="Consolas, DejaVu Sans Mono, monospace">log₂ n + 1</tspan> levels:  <tspan font-family="Consolas, DejaVu Sans Mono, monospace" fill="#4B4FD1" font-weight="600">n log₂ n + n</tspan></text>
+</svg>

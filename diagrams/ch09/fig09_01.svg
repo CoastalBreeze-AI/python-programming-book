@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="256" viewBox="0 0 640 256" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="Two instances of Plan. The name basic refers to an instance whose name is 'basic' and price_cents is 2999; premium refers to one whose name is 'premium' and price_cents is 7999. Each instance holds a reference to the class Plan, which holds currency 'USD' and an initializer function and the functions with_addon and describe. The name Plan also refers to the class.">
+<title>Two instances of Plan and their class</title>
+<rect width="640" height="256" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+  <marker id="arrowGray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/>
+  </marker>
+  <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6667F4"/>
+  </marker>
+</defs>
+<text x="210" y="26" font-size="12" fill="#6B7280" text-anchor="middle" letter-spacing="1">INSTANCES</text>
+<text x="510" y="26" font-size="12" fill="#6B7280" text-anchor="middle" letter-spacing="1">THE CLASS</text>
+<rect x="116" y="48" width="214" height="64" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="130" y="74" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">name</text>
+<line x1="228" y1="69" x2="246" y2="69" stroke="#6B7280" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+<text x="254" y="74" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">'basic'</text>
+<text x="130" y="98" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">price_cents</text>
+<line x1="228" y1="93" x2="246" y2="93" stroke="#6B7280" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+<text x="254" y="98" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">2999</text>
+<text x="88" y="85" font-size="15" text-anchor="end" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">basic</text>
+<line x1="94" y1="80" x2="112" y2="80" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="116" y="168" width="214" height="64" rx="6" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.2"/>
+<text x="130" y="194" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">name</text>
+<line x1="228" y1="189" x2="246" y2="189" stroke="#6B7280" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+<text x="254" y="194" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">'premium'</text>
+<text x="130" y="218" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">price_cents</text>
+<line x1="228" y1="213" x2="246" y2="213" stroke="#6B7280" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+<text x="254" y="218" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">7999</text>
+<text x="88" y="205" font-size="15" text-anchor="end" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">premium</text>
+<line x1="94" y1="200" x2="112" y2="200" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="400" y="40" width="220" height="146" rx="6" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.2"/>
+<rect x="400" y="40" width="220" height="28" rx="6" fill="#E5E7EB"/><rect x="400" y="60" width="220" height="8" fill="#E5E7EB"/>
+<line x1="400" y1="68" x2="620" y2="68" stroke="#1F2937" stroke-width="1.2"/>
+<text x="414" y="59" font-size="14" font-weight="600" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">class Plan</text>
+<text x="414" y="92" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">currency</text>
+<line x1="508" y1="87" x2="526" y2="87" stroke="#6B7280" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+<text x="534" y="92" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">'USD'</text>
+<text x="414" y="118" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">__init__</text>
+<line x1="508" y1="113" x2="526" y2="113" stroke="#6B7280" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+<text x="534" y="118" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">function</text>
+<text x="414" y="144" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">with_addon</text>
+<line x1="508" y1="139" x2="526" y2="139" stroke="#6B7280" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+<text x="534" y="144" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">function</text>
+<text x="414" y="170" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">describe</text>
+<line x1="508" y1="165" x2="526" y2="165" stroke="#6B7280" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+<text x="534" y="170" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">function</text>
+<path d="M330,92 C364,92 360,104 396,104" fill="none" stroke="#6667F4" stroke-width="2.2" marker-end="url(#arrowAccent)"/>
+<path d="M330,212 C368,212 360,140 396,140" fill="none" stroke="#6667F4" stroke-width="2.2" marker-end="url(#arrowAccent)"/>
+<text x="358" y="84" font-size="12" fill="#4B4FD1" text-anchor="middle">class</text>
+<text x="370" y="214" font-size="12" fill="#4B4FD1">class</text>
+<text x="472" y="236" font-size="15" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace" text-anchor="end">Plan</text>
+<path d="M478,231 C510,231 510,214 510,192" fill="none" stroke="#1F2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+</svg>

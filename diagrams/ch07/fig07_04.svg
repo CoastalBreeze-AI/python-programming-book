@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="572" viewBox="0 0 640 572" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="The four fragments of Thompson's construction, where e is an empty move. A character a is a start state s with an edge labeled a to an accepting state f. Concatenation RS joins R's accepting state to S's start with e. Alternation R|S adds a start s with e moves to R and S, and e moves from both accepting states to a new f. Star R* adds e moves from s into R, from R's accepting state to f, from R's accepting state back to R's start, and from s straight to f. Plus is star without the edge from s to f, and R? is star without the loop.">
+<title>The fragments of Thompson's construction</title>
+<rect width="640" height="572" fill="#FFFFFF"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1F2937"/>
+  </marker>
+  <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#6667F4"/>
+  </marker>
+</defs>
+<text x="24" y="42" font-size="13" fill="#1F2937">character</text>
+<text x="24" y="60" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">a</text>
+<circle cx="250" cy="44" r="16" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+<text x="250" y="49" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">s</text>
+<circle cx="430" cy="44" r="16" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+<text x="430" y="49" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">f</text>
+<path d="M266,44 L411,44" fill="none" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="340" y="36" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace" font-weight="600">a</text>
+<text x="24" y="122" font-size="13" fill="#1F2937">concatenation</text>
+<text x="24" y="140" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">RS</text>
+<rect x="190" y="102" width="150" height="44" rx="10" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="210" cy="124" r="12" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+<circle cx="320" cy="124" r="12" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+<text x="265.0" y="130" font-size="16" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">R</text>
+<text x="210" y="161" font-size="11" fill="#6B7280" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">R.start</text>
+<text x="320" y="161" font-size="11" fill="#6B7280" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">R.f</text>
+<rect x="430" y="102" width="150" height="44" rx="10" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="450" cy="124" r="12" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+<circle cx="560" cy="124" r="12" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+<text x="505.0" y="130" font-size="16" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">S</text>
+<text x="450" y="161" font-size="11" fill="#6B7280" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">S.start</text>
+<text x="560" y="161" font-size="11" fill="#6B7280" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">S.f</text>
+<path d="M332,124 L434,124" fill="none" stroke="#6667F4" stroke-width="2" marker-end="url(#arrowAccent)"/>
+<text x="385" y="116" font-size="14" fill="#4B4FD1" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">e</text>
+<text x="24" y="248" font-size="13" fill="#1F2937">alternation</text>
+<text x="24" y="266" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">R|S</text>
+<circle cx="210" cy="250" r="16" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+<text x="210" y="255" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">s</text>
+<circle cx="530" cy="250" r="16" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+<text x="530" y="255" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">f</text>
+<rect x="290" y="182" width="160" height="44" rx="10" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="310" cy="204" r="12" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+<circle cx="430" cy="204" r="12" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+<text x="370.0" y="210" font-size="16" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">R</text>
+<text x="310" y="241" font-size="11" fill="#6B7280" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">R.start</text>
+<text x="430" y="241" font-size="11" fill="#6B7280" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">R.f</text>
+<rect x="290" y="274" width="160" height="44" rx="10" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="310" cy="296" r="12" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+<circle cx="430" cy="296" r="12" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+<text x="370.0" y="302" font-size="16" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">S</text>
+<text x="310" y="333" font-size="11" fill="#6B7280" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">S.start</text>
+<text x="430" y="333" font-size="11" fill="#6B7280" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">S.f</text>
+<path d="M224,242 C240,210 270,204 296,204" fill="none" stroke="#6667F4" stroke-width="2" marker-end="url(#arrowAccent)"/>
+<text x="245" y="214" font-size="14" fill="#4B4FD1" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">e</text>
+<path d="M224,258 C240,290 270,296 296,296" fill="none" stroke="#6667F4" stroke-width="2" marker-end="url(#arrowAccent)"/>
+<text x="245" y="298" font-size="14" fill="#4B4FD1" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">e</text>
+<path d="M442,204 C470,204 500,210 516,240" fill="none" stroke="#6667F4" stroke-width="2" marker-end="url(#arrowAccent)"/>
+<text x="495" y="214" font-size="14" fill="#4B4FD1" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">e</text>
+<path d="M442,296 C470,296 500,290 516,260" fill="none" stroke="#6667F4" stroke-width="2" marker-end="url(#arrowAccent)"/>
+<text x="495" y="298" font-size="14" fill="#4B4FD1" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">e</text>
+<text x="24" y="408" font-size="13" fill="#1F2937">star</text>
+<text x="24" y="426" font-size="14" fill="#1F2937" font-family="Consolas, DejaVu Sans Mono, monospace">R*</text>
+<circle cx="210" cy="410" r="16" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+<text x="210" y="415" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">s</text>
+<circle cx="530" cy="410" r="16" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+<text x="530" y="415" font-size="15" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">f</text>
+<rect x="290" y="388" width="160" height="44" rx="10" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="310" cy="410" r="12" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+<circle cx="430" cy="410" r="12" fill="#FFFFFF" stroke="#1F2937" stroke-width="1.4"/>
+<text x="370.0" y="416" font-size="16" fill="#1F2937" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">R</text>
+<text x="310" y="447" font-size="11" fill="#6B7280" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">R.start</text>
+<text x="430" y="447" font-size="11" fill="#6B7280" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">R.f</text>
+<path d="M226,410 L296,410" fill="none" stroke="#6667F4" stroke-width="2" marker-end="url(#arrowAccent)"/>
+<text x="258" y="402" font-size="14" fill="#4B4FD1" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">e</text>
+<path d="M442,410 L512,410" fill="none" stroke="#6667F4" stroke-width="2" marker-end="url(#arrowAccent)"/>
+<text x="482" y="402" font-size="14" fill="#4B4FD1" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">e</text>
+<path d="M430,398 C420,360 320,360 312,396" fill="none" stroke="#6667F4" stroke-width="2" marker-end="url(#arrowAccent)"/>
+<text x="370" y="366" font-size="14" fill="#4B4FD1" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">e</text>
+<path d="M214,425 C240,488 500,488 526,427" fill="none" stroke="#6667F4" stroke-width="2" marker-end="url(#arrowAccent)"/>
+<text x="370" y="492" font-size="14" fill="#4B4FD1" text-anchor="middle" font-family="Consolas, DejaVu Sans Mono, monospace">e</text>
+<text x="24" y="530" font-size="13" fill="#1F2937">plus <tspan font-family="Consolas, DejaVu Sans Mono, monospace">R+</tspan>: as star, without the edge from <tspan font-family="Consolas, DejaVu Sans Mono, monospace">s</tspan> to <tspan font-family="Consolas, DejaVu Sans Mono, monospace">f</tspan>.</text>
+<text x="24" y="552" font-size="13" fill="#1F2937"><tspan font-family="Consolas, DejaVu Sans Mono, monospace">R?</tspan>: as star, without the loop.</text>
+<g stroke="#D1D5DB" stroke-width="1.2">
+  <line x1="24" y1="84" x2="616" y2="84"/><line x1="24" y1="172" x2="616" y2="172"/>
+  <line x1="24" y1="338" x2="616" y2="338"/><line x1="24" y1="506" x2="616" y2="506"/>
+</g>
+</svg>
