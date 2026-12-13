@@ -13,7 +13,7 @@ This repository matches the **first printing, 2026**. Corrections are listed in 
 | `labs/` | Each chapter's lab listings that aren't module code, as one runnable script per chapter (Chapters 2 to 16), generated from the chapter |
 | `advanced/ch07_nfa.py` | The backtracking-free regular expression matcher of Chapter 7's Advanced section, as a standalone script |
 | `pyproject.toml` | The package metadata built in Section 15.9, with the `tinykit` command |
-| `diagrams/` | The book's 61 diagrams as SVG files, one per figure (`chNN/figNN_MM.svg` is Figure N.M). They're part of the book, not the code: see License below |
+| `diagrams/` | The book's 63 diagrams as SVG files, one per figure (`chNN/figNN_MM.svg` is Figure N.M). They're part of the book, not the code: see License below |
 | `CHECKSUMS.txt` | The SHA-256 hash of every file in `tinykit/` |
 | `ERRATA.md` | Corrections to the book and the code |
 
