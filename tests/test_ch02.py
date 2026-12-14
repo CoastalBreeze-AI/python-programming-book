@@ -1,6 +1,6 @@
 """Tests for tinykit.money (Chapter 2).
 
-Run from Instructor Materials/Labs:
+Run it from the folder that contains tests/ and tinykit/:
     python -m unittest tests.test_ch02
 """
 import unittest

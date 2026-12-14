@@ -1,8 +1,7 @@
 """Chapter 2 lab: Listings 2.23, 2.24.
 
-Generated from the chapter by tools/listings.py, so it matches the printed
-code; regenerate it rather than editing it. Run it from the folder that holds
-tinykit (the repository's root, or Instructor Materials/Labs), for example:
+Generated from the chapter, so it matches the printed code.
+Run it from the folder that contains labs/ and tinykit/:
     python -X utf8 labs/ch02_starting_tinykit_lab.py
 Printed numbers match the book's, except timings, memory sizes, and anything
 that depends on string hashing.

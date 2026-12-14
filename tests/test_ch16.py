@@ -1,5 +1,6 @@
-"""Tests for tinykit/parallel.py (Chapter 16). Run from Instructor Materials/Labs:
+"""Tests for tinykit/parallel.py (Chapter 16).
 
+Run it from the folder that contains tests/ and tinykit/:
     python -m unittest tests.test_ch16
 """
 import asyncio

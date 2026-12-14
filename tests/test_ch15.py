@@ -1,6 +1,7 @@
 """Tests for Chapter 15: property-based testing and the command-line interface.
 
-Run from Instructor Materials/Labs with:  python -m unittest tests.test_ch15
+Run it from the folder that contains tests/ and tinykit/:
+    python -m unittest tests.test_ch15
 """
 import contextlib
 import copy
