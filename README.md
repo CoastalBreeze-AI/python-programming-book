@@ -17,11 +17,13 @@ This repository matches the **first printing, 2026**. Corrections are listed in 
 | `CHECKSUMS.txt` | The SHA-256 hash of every file in `tinykit/` |
 | `ERRATA.md` | Corrections to the book and the code |
 
-**Building it yourself is the point.** `tinykit/` here is the finished library. The labs teach by having you type each module from its listings, run the tests, and break things on purpose to see what fails. Use this copy to check your work or to unblock yourself, not as a substitute (Appendix A, Section A.3). The one file you're meant to download rather than type is `tinykit/data.py`.
+**Download it and use it.** `tinykit/` here is the finished library, so you don't need to type any module. The labs teach by having you read each module beside its listings, run the tests, break things on purpose to see what fails, and extend the code (Appendix A, Section A.3). Typing is optional: the first task of each lab suggests one short piece to type or write yourself, and the tests check it. Keep an untouched copy, so that you can go back to it after you change a module.
 
 ## Quick start
 
 You need **Python 3.12 or newer** (the book was tested on CPython 3.14.6). Nothing else: every listing uses only the standard library.
+
+No Git? On this page, choose **Code**, then **Download ZIP**, and unzip it. Otherwise, clone the repository:
 
 ```text
 git clone https://github.com/coastalbreeze-ai/python-programming-book.git
