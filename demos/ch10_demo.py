@@ -386,9 +386,8 @@ class Throttled:
 
     def __getattr__(self, name):
         # Called only when normal lookup fails. Refusing "inner"
-        # itself stops
-        # an endless loop when inner hasn't been set yet, as
-        # during copying.
+        # itself stops an endless loop when inner hasn't been
+        # set yet, as during copying.
         if name == "inner":
             raise AttributeError(name)
         return getattr(self.inner, name)

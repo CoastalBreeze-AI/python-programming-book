@@ -140,8 +140,7 @@ class Invoice:
 
     def __reduce__(self):
         # pickle will call print(...) while loading; an attacker
-        # would call
-        # os.system or anything else instead.
+        # would call os.system or anything else instead.
         return (print, ("this ran while the file was being loaded",))
 
 

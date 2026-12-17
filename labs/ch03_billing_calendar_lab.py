@@ -92,8 +92,7 @@ from tinykit.data import END, make_company
 company = make_company()
 
 # If the company refunded the unused days of a cancelled
-# customer's last
-# month, what would it have paid back?
+# customer's last month, what would it have paid back?
 churned = 0
 refunds = 0
 largest = 0

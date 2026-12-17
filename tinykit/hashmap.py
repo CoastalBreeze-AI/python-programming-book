@@ -86,9 +86,8 @@ class HashMap:
 
     def __iter__(self):
         # Iterating over a fresh list of keys means that
-        # changing the map
-        # inside a loop can't confuse the loop. Chapter 11
-        # avoids the copy.
+        # changing the map inside a loop can't confuse the loop.
+        # Chapter 11 avoids the copy.
         return iter(self.keys())
 
     def items(self) -> list[tuple]:

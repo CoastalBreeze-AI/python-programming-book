@@ -23,9 +23,8 @@ def parse_money(text):
     whole, point, fraction = body.partition(".")
     digits = whole.replace(",", "")
     # Each test runs only if the ones before it passed
-    # (short-circuit), so
-    # int(digits) is never called on text that isn't made of
-    # digits.
+    # (short-circuit), so int(digits) is never called on text
+    # that isn't made of digits.
     valid = (digits.isascii() and digits.isdecimal()
              and (fraction == "" or (fraction.isascii() and fraction.isdecimal()))
              and len(fraction) <= 2

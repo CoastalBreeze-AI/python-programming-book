@@ -72,9 +72,8 @@ def delete(table: dict, key: Hashable) -> None:
     for i, (k, _) in enumerate(bucket):
         if k == key:
             # Order within a bucket doesn't matter, so move the
-            # last pair
-            # into the hole instead of shifting everything after
-            # it.
+            # last pair into the hole instead of shifting
+            # everything after it.
             bucket[i] = bucket[-1]
             bucket.pop()
             table["size"] -= 1

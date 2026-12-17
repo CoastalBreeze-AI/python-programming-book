@@ -84,8 +84,7 @@ print(len(text), "code points,", len(data), "bytes")
 print("UTF-16:", len(text.encode("utf-16-le")), "bytes;",
       "UTF-32:", len(text.encode("utf-32-le")), "bytes")
 # Every byte of a multibyte character has its high bit set, so
-# an ASCII
-# byte such as a space or a comma is never part of one.
+# an ASCII byte such as a space or a comma is never part of one.
 print([byte >= 0x80 for byte in "€".encode("utf-8")])
 
 

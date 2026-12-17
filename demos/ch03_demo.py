@@ -74,9 +74,8 @@ print("total before END:", total)
 
 # ---- Listing 3.3 ----
 # A Python transcription of the Zune 30's day-to-year loop. days
-# counts
-# from January 1, 1980, which is day 1; 10593 is December 31,
-# 2008.
+# counts from January 1, 1980, which is day 1; 10593 is December
+# 31, 2008.
 days = 10593
 year = 1980
 steps = 0
@@ -218,9 +217,8 @@ for days_since in range(1, 18_629):
     days = days_since
     year = 1980
     # Invariant: days_since is days plus the lengths of years
-    # 1980..year-1,
-    # and days >= 1. Variant: days, which falls by 365 or 366
-    # each pass.
+    # 1980..year-1, and days >= 1. Variant: days, which falls by
+    # 365 or 366 each pass.
     while True:
         leap = (year % 4 == 0 and year % 100 != 0) or year % 400 == 0
         if leap:
@@ -242,10 +240,8 @@ print("last day:", truth, "is day", days, "of", year)
 
 # ---- Listing 3.22 ----
 # Check the verification conditions of the division loop on
-# every state
-# in a small box. I is the invariant; "weak" leaves out r >= 0.
-# Each
-# implication A => C is written (not A) or C.
+# every state in a small box. I is the invariant; "weak" leaves
+# out r >= 0. Each implication A => C is written (not A) or C.
 for name in ["strong", "weak"]:
     checked = 0
     failure = None

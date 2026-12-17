@@ -27,9 +27,8 @@ print("asked but stayed: ", len(asked_to_cancel - churned))
 print("churned silently: ", len(churned - asked_to_cancel))
 
 # The raw export has a duplicated line. A set finds it;
-# dict.fromkeys
-# removes it while keeping the first copy of every line in
-# place.
+# dict.fromkeys removes it while keeping the first copy of every
+# line in place.
 lines = raw_customer_export().splitlines()
 unique = list(dict.fromkeys(lines))
 print("lines:", len(lines), " distinct:", len(set(lines)), " kept:", len(unique))

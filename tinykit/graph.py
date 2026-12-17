@@ -258,8 +258,8 @@ def find_cycle(graph: Graph) -> list | None:
                     stack.append((v, iter(graph.neighbors(v))))
                     break
                 # A back edge closes a cycle; in an undirected
-                # graph, the edge
-                # back to u's own parent doesn't count.
+                # graph, the edge back to u's own parent doesn't
+                # count.
                 if v in on_path and (graph.directed or v != parent[u]):
                     cycle = [u]
                     while cycle[-1] != v:

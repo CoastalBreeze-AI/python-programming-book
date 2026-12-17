@@ -51,11 +51,9 @@ def resolve_inside(root, name):
 
 
 # Parsers. Each takes a raw value and returns a clean one or
-# raises
-# ValueError. Only ValueError means "bad data"; any other
-# exception is a
-# bug in the parser, and it should stop the program rather than
-# be reported.
+# raises ValueError. Only ValueError means "bad data"; any other
+# exception is a bug in the parser, and it should stop the
+# program rather than be reported.
 
 def _text(value):
     """Return value stripped of surrounding spaces, if it is a string."""
@@ -193,8 +191,7 @@ CUSTOMER_SCHEMA = {
 }
 
 # A clean file holds cents, so its column says so. Reading cents
-# with
-# parse_cents would multiply every charge by 100.
+# with parse_cents would multiply every charge by 100.
 CLEAN_CUSTOMER_SCHEMA = {
     name: spec for name, spec in CUSTOMER_SCHEMA.items() if name != "monthly_charge"
 } | {"monthly_cents": (int_between(0, 10**7), True)}
@@ -327,8 +324,8 @@ def read_jsonl(source, schema=None, key=None):
 
 
 # Writers. A file is replaced only after its new contents are
-# complete and
-# on disk, so a crash leaves either the old file or the new one.
+# complete and on disk, so a crash leaves either the old file or
+# the new one.
 
 def _fsync_directory(directory):
     """Make a rename in directory durable, where the system allows it."""

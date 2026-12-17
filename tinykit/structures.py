@@ -225,9 +225,8 @@ class TreeMap:
             raise KeyError(key)
         if node.left is not None and node.right is not None:
             # Two children: copy in the successor, the smallest
-            # key on the
-            # right, then delete the successor node, which has
-            # no left child.
+            # key on the right, then delete the successor node,
+            # which has no left child.
             parent, successor = node, node.right
             while successor.left is not None:
                 parent, successor = successor, successor.left

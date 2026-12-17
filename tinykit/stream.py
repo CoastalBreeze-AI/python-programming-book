@@ -96,9 +96,8 @@ def sessions(events: Iterable[Event]) -> Iterator[Event]:
         session = open_sessions.get(customer_id)
         if session is None:
             # A pause or stop with no open session means the
-            # input began
-            # partway through that session, which can't be
-            # measured.
+            # input began partway through that session, which
+            # can't be measured.
             if event["action"] == "play":
                 open_sessions[customer_id] = {
                     "customer_id": customer_id,
@@ -118,9 +117,8 @@ def sessions(events: Iterable[Event]) -> Iterator[Event]:
 
 
 # Windows are aligned to this instant, so windows whose length
-# divides a
-# day start at midnight, and every length gives one unbroken
-# sequence.
+# divides a day start at midnight, and every length gives one
+# unbroken sequence.
 _EPOCH = dt.datetime(2000, 1, 1)
 
 
