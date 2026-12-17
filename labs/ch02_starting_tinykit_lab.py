@@ -22,8 +22,8 @@ invoices = company["invoices"]
 print(len(invoices), "invoices; the first is", invoices[0])
 
 # Chapter 3 explains for and if. Read the loop as: for each
-# invoice in the
-# list, if it is dated in 2025, run the three indented lines.
+# invoice in the list, if it is dated in 2025, run the three
+# indented lines.
 count = 0
 total_cents = 0
 total_dollars = 0.0

@@ -11,6 +11,7 @@ This repository matches the **first printing, 2026**. Corrections are listed in 
 | `tinykit/` | The complete library: 18 modules and an empty `__init__.py`. The book prints each module in its listings (Appendix A, Section A.3, has the table of listings), sometimes with a `# ... omitted:` line where code is left out; this folder has every line. The company simulator, `data.py`, isn't printed at all (Appendix C) |
 | `tests/` | The library's tests, one file per chapter from 2 to 16, plus `test_appc.py` for the simulator of Appendix C (Appendix A, Section A.4) |
 | `labs/` | Each chapter's lab listings that aren't module code, as one runnable script per chapter (Chapters 2 to 16), generated from the chapter |
+| `demos/` | Each chapter's script listings outside the lab section, as one runnable script per chapter, generated from the chapter. Interactive `>>>` sessions aren't included; type those yourself. Chapter 2 has only sessions, so it has no script. `demos/separate/` holds nine listings that are files of their own, including those that stop with an error on purpose |
 | `advanced/ch07_nfa.py` | The backtracking-free regular expression matcher of Chapter 7's Advanced section, as a standalone script |
 | `pyproject.toml` | The package metadata built in Section 15.9, with the `tinykit` command |
 | `diagrams/` | The book's 63 diagrams as SVG files, one per figure (`chNN/figNN_MM.svg` is Figure N.M). They're part of the book, not the code: see License below |
@@ -48,6 +49,14 @@ python -X utf8 labs/ch02_starting_tinykit_lab.py
 ```
 
 Most take a few seconds. Chapter 11's generates 200,000 viewing events, about a minute, and caches them in `out/`; Chapter 16's starts worker processes and a local web server on 127.0.0.1, about half a minute. Chapter 15's ends with a `unittest` run whose failing test is the point of Listing 15.23, so it exits with status 1 by design. Only Chapter 11's writes a file (`out/events.jsonl`, about 25 MB, ignored by Git); run it from a scratch folder if you'd rather keep this one clean.
+
+**Run a chapter's demonstrations** from this folder:
+
+```text
+python -X utf8 demos/ch12_demo.py
+```
+
+They print the output shown in the book, and most take a few seconds. Chapter 11's takes about a minute and writes `out/events.jsonl`, as its lab script does. The files in `demos/separate/` say at the top how to run each one, and which of them fail on purpose.
 
 **Try the command-line tool** of Chapter 15:
 
